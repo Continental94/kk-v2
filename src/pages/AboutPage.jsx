@@ -10,21 +10,29 @@ import {
   vision,
 } from "../data/siteData";
 import { Link } from "react-router-dom";
+import "../org.css";
 import Sections from "../components/Sections";
 import { aboutLinksBlock, positioningBlock, whyExistBlock } from "../data/pages";
-function TeamCard({ name, role, photo }) {
+function TeamCard({ name, role, dept, photo, size }) {
   return (
-    <div className="mgmt-card">
+    <div className={`mgmt-card org__card ${size ? `org__card--${size}` : ""}`}>
       <div className={`mgmt-card__photo ${photo ? "" : "mgmt-card__photo--empty"}`}>
         <img src={photo || logoMark} alt={photo ? name : ""} loading="lazy" />
       </div>
       <div>
         <div className="mgmt-card__name">{name}</div>
         <div className="mgmt-card__role">{role}</div>
+        {dept && <div className="org__dept">{dept}</div>}
       </div>
     </div>
   );
 }
+const channels = [
+  ["Reporting line", "Team members communicate work updates, requests and concerns first to the person directly responsible for supervising their work."],
+  ["Departmental escalation", "Departmental leads review issues within their functions and escalate matters requiring wider authority, resources or strategic decisions to the CEO."],
+  ["Cross-functional communication", "Executives and teams may communicate directly when a task requires collaboration, while keeping their respective leads informed."],
+  ["Official updates", "Important decisions, task assignments, progress reports and approvals should be documented through the organisation's approved communication channels."],
+];
 export function FaqItem({ q, a }) {
   let [open, setOpen] = useState(false);
   return (
@@ -285,10 +293,48 @@ export default function AboutPage() {
               our community.
             </p>
           </div>
-          <div className="grid cols-4 gap-6">
-            {team.map((member, index) => (
-              <TeamCard key={`${member.role}-${index}`} {...member} />
+          <div className="org">
+            {team.filter((m) => m.tier === "ceo").map((m) => (
+              <div className="org__ceo" key={m.name}>
+                <TeamCard {...m} size="ceo" />
+              </div>
             ))}
+            <div className="org__execs">
+              {team.filter((m) => m.tier === "exec").map((m) => (
+                <div className="org__node" key={m.name}>
+                  <TeamCard {...m} />
+                </div>
+              ))}
+            </div>
+            <p className="org__note">
+              Each executive leads their functional area and reports to the Founder / Chief
+              Executive Officer.
+            </p>
+          </div>
+          {team.some((m) => m.tier === "support") && (
+            <div className="org__support">
+              <p className="label label--teal org__support-title">Management Support</p>
+              <div className="org__support-grid">
+                {team.filter((m) => m.tier === "support").map((m) => (
+                  <TeamCard key={m.name} {...m} />
+                ))}
+              </div>
+            </div>
+          )}
+          <div className="org__comm">
+            <h3 className="org__comm-title">Channel of communication</h3>
+            <ol className="org__comm-list">
+              {channels.map(([t, d]) => (
+                <li key={t}>
+                  <strong>{t}</strong>
+                  <span>{d}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="org__guide">
+              <strong>Guiding principle:</strong> communicate through the appropriate
+              reporting line, collaborate across teams, and escalate promptly when necessary.
+            </p>
           </div>
         </div>
       </section>
