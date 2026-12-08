@@ -199,6 +199,7 @@ export const buildSteps = [
 // Put the picture files in  public/team/  and list them here.
 // ─────────────────────────────────────────────────────────────
 export const team = [
+  { name: "Engr. Omotayo B.", role: "Chief Executive Officer", photo: "/team/omotayo-badmus.jpg" },
   { name: "Ms. Oluwaseyifunmi Salu", role: "General Secretary", photo: "/team/oluwaseyifunmi-salu.jpg" },
   { name: "Ms. Felix Francisca C.", role: "Human Resource Manager", photo: "/team/felix-francisca.jpg" },
   { name: "Ms. John Deborah Ikpe", role: "Chief Financial Officer", photo: "/team/john-deborah-ikpe.jpg" },
