@@ -285,7 +285,7 @@ export default function AboutPage() {
               our community.
             </p>
           </div>
-          <div className="grid cols-3 gap-6">
+          <div className="grid cols-4 gap-6">
             {team.map((member, index) => (
               <TeamCard key={`${member.role}-${index}`} {...member} />
             ))}

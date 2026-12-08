@@ -207,16 +207,17 @@ export default function ContactPage() {
                   }}
                 >
                   {[
-                    ["IG", site.social.instagram],
-                    ["X", site.social.twitter],
-                    ["in", site.social.linkedin],
-                  ].map(([label, url]) => (
+                    ["IG", site.social.instagram, "Instagram"],
+                    ["TT", site.social.tiktok, "TikTok"],
+                    ["FB", site.social.facebook, "Facebook"],
+                  ].map(([label, url, full]) => (
                     <a
                       key={label}
                       href={url}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={label}
+                      aria-label={full}
+                      title={full}
                     >
                       {label}
                     </a>
