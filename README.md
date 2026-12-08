@@ -1,30 +1,31 @@
 # Kreative Korner website (React)
 
-React + Vite + React Router. The original design and pages (Home, About, Services, Academy,
-Journal, Contact) are kept, and new pages from the Kreative Korner blueprint are linked in.
+React + Vite + React Router. The v2 design with the content from the Kreative Korner blueprint.
 
-## Run it on your laptop
+## Run it
     npm install
     npm run dev        # http://localhost:5173
     npm run build      # production build into dist/ (Netlify does this for you)
 
 ## Pages
-Original: Home `/`, About `/about`, Services `/services`, Academy `/academy`,
-Journal `/blog` and `/blog/:slug`, Contact `/contact`.
-New: Create `/create`, Build `/build`, Learn `/learn`, Connect `/connect`,
-Who We Serve `/who-we-serve`, Values & Beliefs `/values`.
+Home `/`, About `/about` (Management Team at `/about#team`), Services `/services`,
+Create `/create`, Build `/build`, Learn `/learn`, Connect `/connect`, Who We Serve `/who-we-serve`,
+Values & Beliefs `/values`, Journal `/blog`, Contact `/contact`. The old `/academy` link goes to Learn.
 
-## Where things live
-- src/pages/*.jsx          original pages (Home, About, Services, Academy, Blog, Contact)
-- src/data/pages.js        wording and layout of the NEW pages, plus the link sections shown on Home, Services and About
-- src/data/siteData.js     name, contact details, menu (navItems), team, FAQs, posts, testimonials
-- src/components/Sections.jsx  how the new pages' sections are drawn
-- src/styles.css           all styling
+## Adding your Management Team (About page)
+1. Put each photo in `public/team/` (portrait photos work best, any size above 800px tall).
+2. Open `src/data/siteData.js`, find `export const team`, and fill in each person:
+       { name: "Ada Obi", role: "Founder & Executive Director", photo: "/team/ada-obi.jpg" }
+   Add or delete lines to change how many people are shown.
 
-## Replace before presenting
-Contact email, phone, location and social links (siteData.js `site`), the "Add Name" team cards,
-the testimonials and the stat numbers are placeholders.
-The top banner text is in siteData.js (`announcement`).
+## Adding Partners (Home page, above the footer)
+1. Put each logo in `public/partners/` (PNG or SVG with a transparent background).
+2. In `src/data/siteData.js`, find `export const partners` and fill in each one:
+       { name: "Acme Ltd", logo: "/partners/acme.png", url: "https://acme.com" }
+
+## Other things to replace
+Contact email, phone, location and social links (`site` in siteData.js).
+Wording for the new pages is in `src/data/pages.js`; wording shared by Home/About/Services is in `src/data/siteData.js`.
 
 ## Deploying
-Commit and push to GitHub; Netlify rebuilds automatically (netlify.toml included).
+Commit and push to GitHub; Netlify rebuilds automatically (netlify.toml is included).

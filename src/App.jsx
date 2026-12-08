@@ -1,11 +1,10 @@
 import { useEffect } from "react";
-import { Route, Routes, useLocation } from "react-router-dom";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import AnnouncementBar from "./components/AnnouncementBar";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import Sections from "./components/Sections";
 import AboutPage from "./pages/AboutPage";
-import AcademyPage from "./pages/AcademyPage";
 import BlogPage from "./pages/BlogPage";
 import BlogPostPage from "./pages/BlogPostPage";
 import ContactPage from "./pages/ContactPage";
@@ -50,7 +49,7 @@ export default function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/services" element={<ServicesPage />} />
-          <Route path="/academy" element={<AcademyPage />} />
+          <Route path="/academy" element={<Navigate to="/learn" replace />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />

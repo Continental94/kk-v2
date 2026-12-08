@@ -1,11 +1,11 @@
 import logoMark from "../assets/mark-white.png";
 import { useState } from "react";
-import { faqs, site } from "../data/siteData";
+import { contactInterests, faqs, site } from "../data/siteData";
 import { FaqItem } from "./AboutPage";
 const emptyForm = {
   name: "",
   email: "",
-  interest: "Brand & Identity",
+  interest: contactInterests[0],
   message: "",
 };
 function ContactForm() {
@@ -73,8 +73,8 @@ function ContactForm() {
   ) : (
     <form onSubmit={handleSubmit} noValidate>
       {[
-        ["name", "Your name", "text", "Adaeze Okafor"],
-        ["email", "Email address", "email", "hello@email.com"],
+        ["name", "Your name", "text", "Your full name"],
+        ["email", "Email address", "email", "you@example.com"],
       ].map(([id, label, type, placeholder]) => (
         <div key={id} className="form-field">
           <label htmlFor={id}>{label}</label>
@@ -101,14 +101,7 @@ function ContactForm() {
       <div className="form-field">
         <label htmlFor="interest">What are you interested in?</label>
         <select id="interest" name="interest" value={form.interest} onChange={handleChange}>
-          {[
-            "Brand & Identity",
-            "UI/UX Design",
-            "Web & App Development",
-            "Photography & Videography",
-            "Kreative Korner Academy",
-            "Something else",
-          ].map((option) => (
+          {contactInterests.map((option) => (
             <option key={option}>{option}</option>
           ))}
         </select>
@@ -120,7 +113,7 @@ function ContactForm() {
           name="message"
           value={form.message}
           onChange={handleChange}
-          placeholder="Tell us about what you're looking to build..."
+          placeholder="Tell us about what you’d like to create, build, learn or solve…"
         />
         {errors.message && (
           <span
@@ -169,7 +162,7 @@ export default function ContactPage() {
               maxWidth: "22ch",
             }}
           >
-            Let’s build, brand, or train something together.
+            Let’s create, build, learn and solve together.
           </h1>
         </div>
       </section>

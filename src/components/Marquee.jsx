@@ -5,7 +5,7 @@ const marqueeItems = [
   "Photography",
   "Videography",
   "Motion Design",
-  "Academy Training",
+  "Talent Development",
   "Creative Direction",
 ];
 export default function Marquee({ dark = true }) {

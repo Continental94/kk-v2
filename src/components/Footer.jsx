@@ -39,8 +39,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="footer__brand-desc">
-              {site.tagline} A creative and technology ecosystem helping ideas, brands and
-              people grow with clarity.
+              {site.tagline} An African creative and technology ecosystem.
             </p>
           </div>
           <div>
@@ -52,7 +51,6 @@ export default function Footer() {
                 ["/values", "Values & Beliefs"],
                 ["/who-we-serve", "Who We Serve"],
                 ["/services", "Services"],
-                ["/academy", "Academy"],
                 ["/blog", "Journal"],
                 ["/contact", "Contact"],
               ].map(([to, label]) => (
@@ -70,7 +68,6 @@ export default function Footer() {
                 ["/build", "Build"],
                 ["/learn", "Learn"],
                 ["/connect", "Connect"],
-                ["/academy", "Academy"],
               ].map(([to, label]) => (
                 <li key={to}>
                   <Link to={to}>{label}</Link>
@@ -95,7 +92,7 @@ export default function Footer() {
           <span>
             © {year} {site.name}. All rights reserved.
           </span>
-          <span>Creative · Technology · Education</span>
+          <span>Create · Build · Learn · Solve</span>
         </div>
       </div>
     </footer>

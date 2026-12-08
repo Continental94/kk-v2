@@ -1,6 +1,7 @@
 export const site = {
   name: "Kreative Korner",
-  tagline: "Where creativity, technology and learning meet.",
+  tagline: "Building the Future Through Creativity & Technology.",
+  motto: "Create. Build. Learn. Solve.",
   location: "Lagos, Nigeria",
   email: "hello@creativecorner.studio",
   phone: "+234 800 000 0000",
@@ -13,106 +14,93 @@ export const site = {
 
 export const announcement = {
   active: true,
-  text: "⚡ Kreative Korner Academy — the next cohort opens for applications soon.",
-  linkLabel: "Apply now →",
-  link: "/academy",
+  text: "Kreative Korner — an African creative and technology ecosystem.",
+  linkLabel: "Learn more →",
+  link: "/about",
 };
-
-export const pillars = [
-  {
-    id: "creative",
-    label: "Creative",
-    color: "var(--creative)",
-    description:
-      "Brand identity, storytelling and production for businesses and individuals who need to be felt, not just seen.",
-  },
-  {
-    id: "tech",
-    label: "Technology",
-    color: "var(--tech)",
-    description:
-      "Functional, scalable, human-centered digital products — from first wireframe to shipped app.",
-  },
-  {
-    id: "education",
-    label: "Education",
-    color: "var(--education)",
-    description:
-      "Quarterly cohorts that turn curiosity into capability, with real mentors and real portfolios.",
-  },
-];
 
 export const aboutIntro = {
   intro:
-    "Kreative Korner is a creative and technology ecosystem built to help ideas, brands, and people grow with clarity and confidence.",
+    "Kreative Korner is a creative and technology ecosystem operating at the intersection of creativity, technology, education, and innovation.",
   body: [
-    "We operate at the intersection of creativity, technology, and education — supporting startups, tech-driven brands, and individuals at every stage of their journey. Whether you’re nurturing an idea, building a product, telling a story, or learning a new digital skill, Kreative Korner becomes your partner from vision to execution.",
-    "For businesses and startups, we design and develop digital products that are functional, scalable, and human-centered. From apps and websites to complete brand identities, we help companies define who they are, how they show up, and how they connect with their audience — strategically and creatively.",
-    "For individuals, we offer professional photography, videography, and creative production for weddings, personal shoots, events, and special projects. We approach every moment with the same storytelling depth, creativity, and excellence we bring to brands.",
-    "Beyond services, Kreative Korner is also a learning ground for the next generation of tech and creative professionals. Through our quarterly training programs, we provide structured learning paths for individuals who want to break into tech and creative fields.",
+    "We help people and businesses turn ideas into brands, digital products, creative experiences, and practical solutions.",
+    "Beyond providing services, we are building an ecosystem that develops talent, encourages collaboration, and creates technology-driven solutions to real world challenges, with a particular focus on opportunities within Africa.",
   ],
-  closing:
-    "Kreative Korner is not just where work gets done — it’s where skills are built, ideas are shaped, and futures are launched.",
+  closing: "Kreative Korner exists to create, build, learn, and solve.",
 };
 
 export const mission =
-  "To empower startups, brands, and individuals by combining creativity, technology, and education under one roof. We simplify the journey from idea to execution by building purposeful digital products, strong brand identities, and practical learning experiences that are scalable, human-centered, and future-ready.";
+  "To empower people, businesses, and communities through creativity, technology, education, and innovation while building practical solutions to real world challenges across Africa.";
 
 export const vision =
-  "To become a globally trusted creative and technology ecosystem — known not only for building products and brands, but also for developing talent, shaping careers, and creating meaningful impact where creativity meets technology at every stage of growth.";
+  "To become a globally trusted African creative and technology ecosystem known for building meaningful solutions, developing exceptional talent, and contributing to Africa’s digital and economic growth.";
 
+// "Our Goal": an ecosystem where…
 export const outcomes = [
-  "Ideas move from concept to creation",
-  "Brands grow with clarity and intention",
-  "Individuals gain skills, confidence, and direction",
-  "Stories evolve from moments into lasting impact",
+  "Problems become opportunities for innovation.",
+  "Ideas move from concept to creation.",
+  "People gain skills, confidence, and direction.",
+  "Businesses grow through creativity and technology.",
+  "Talent connects with meaningful opportunities.",
+  "African challenges inspire African solutions.",
 ];
 
+// "In simple terms"
+export const simpleTerms = [
+  "We help people build.",
+  "We help businesses grow.",
+  "We develop talent.",
+  "We build solutions.",
+];
+
+// `pillar` only picks the accent colour (creative = copper, tech = teal, education = gold)
 export const values = [
   {
     title: "Creativity with Purpose",
-    description:
-      "We believe creativity should solve problems, tell meaningful stories, and create real value.",
+    description: "We create to communicate, solve problems, and generate value.",
     pillar: "creative",
   },
   {
     title: "Technology with Intention",
     description:
-      "We design and build solutions that are thoughtful, scalable, and user-focused.",
+      "We use technology to create useful, human-centered, and scalable solutions.",
     pillar: "tech",
   },
   {
-    title: "Learning as a Pathway",
-    description:
-      "We see education as empowerment — clear roadmaps and practical knowledge that open doors.",
+    title: "Innovation through Problem-Solving",
+    description: "We focus on understanding real problems before building solutions.",
     pillar: "education",
   },
   {
-    title: "Partnership First",
-    description:
-      "Whether clients, collaborators, or learners — we work side by side, built on trust and transparency.",
+    title: "Learning & Growth",
+    description: "We continuously develop people, skills, ideas, and capabilities.",
     pillar: "creative",
   },
   {
-    title: "Storytelling Matters",
+    title: "Partnership",
     description:
-      "From branding to photography to product design, we believe stories connect, inspire, and endure.",
+      "We believe meaningful results are built through trust, collaboration, and shared goals.",
     pillar: "tech",
   },
   {
-    title: "Quality in Every Detail",
-    description:
-      "We hold ourselves to high standards — from strategy to execution to learning experiences.",
+    title: "Quality",
+    description: "We pursue excellence from strategy through execution.",
     pillar: "education",
   },
   {
-    title: "Adaptability & Growth",
-    description:
-      "We evolve with technology, stay curious, and continuously refine our craft to stay relevant.",
+    title: "Adaptability",
+    description: "We remain curious, flexible, and ready to evolve.",
     pillar: "creative",
+  },
+  {
+    title: "Impact",
+    description:
+      "We measure our work by the value it creates and the problems it helps solve.",
+    pillar: "tech",
   },
 ];
 
+// Creative & Technology Services (the Create pillar)
 export const services = [
   {
     title: "Brand Identity & Strategy",
@@ -120,18 +108,13 @@ export const services = [
     pillar: "creative",
   },
   {
-    title: "UI/UX Design",
+    title: "UI/UX & Product Design",
     description: "Interfaces people understand in the first five seconds.",
     pillar: "tech",
   },
   {
     title: "Web & App Development",
     description: "Fast, scalable builds — from landing page to full product.",
-    pillar: "tech",
-  },
-  {
-    title: "Product & Digital Solutions",
-    description: "End-to-end product thinking, from idea to roadmap.",
     pillar: "tech",
   },
   {
@@ -145,138 +128,127 @@ export const services = [
     pillar: "creative",
   },
   {
-    title: "Creative Direction & Content Production",
+    title: "Creative Direction",
     description: "A single creative vision, carried across every asset.",
+    pillar: "creative",
+  },
+  {
+    title: "Content Production",
+    description: "Stories, visuals and campaign assets produced to communicate clearly.",
     pillar: "creative",
   },
 ];
 
-export const academyFeatures = [
+// Talent Development (the Learn pillar)
+export const learnFeatures = [
   {
-    title: "Structured Quarterly Cohorts",
-    description: "New intake every quarter, so you always know when to start.",
-    pillar: "education",
+    title: "Structured training",
+    description: "Clear learning roadmaps, from beginner foundations to practical proficiency.",
   },
   {
-    title: "Tech & Creative Tracks",
-    description: "Design, development, product, media, branding and more.",
-    pillar: "education",
+    title: "Practical projects",
+    description: "You build real work, not just exercises.",
   },
   {
-    title: "Clear Learning Roadmaps",
-    description: "From beginner foundations to practical proficiency.",
-    pillar: "education",
+    title: "Mentorship",
+    description: "Guidance from professionals actively working in the field.",
   },
   {
-    title: "Expert-Led Sessions",
-    description: "Taught by professionals actively working in the field.",
-    pillar: "education",
+    title: "Portfolio development",
+    description: "Work you can show to clients and employers.",
   },
   {
-    title: "Hands-On Projects & Mentorship",
-    description: "You build real work, with real people guiding you.",
-    pillar: "education",
+    title: "Career development",
+    description: "Direction and support for your next opportunity.",
   },
   {
-    title: "Career-Focused Outcomes",
-    description: "Portfolio development aimed at your next opportunity.",
-    pillar: "education",
+    title: "Community learning",
+    description: "Learn alongside others, and share what you know.",
   },
 ];
 
-export const academySteps = [
+// How we build (the Build pillar)
+export const buildSteps = [
+  { title: "Problem research", description: "Understanding real problems before building anything." },
   {
-    step: "01",
-    title: "Enroll in a Track",
-    description:
-      "Choose a tech or creative track — design, development, product, media or branding.",
+    title: "Opportunity discovery",
+    description: "Finding where creativity and technology can create real value.",
+  },
+  { title: "Product ideation", description: "Turning insight into concepts worth testing." },
+  {
+    title: "Validation",
+    description: "Checking that the idea solves a need people actually have.",
+  },
+  { title: "Prototyping", description: "Making ideas tangible so they can be tested early." },
+  {
+    title: "Digital product development",
+    description: "Building practical, human-centered and scalable products.",
   },
   {
-    step: "02",
-    title: "Learn the Roadmap",
-    description:
-      "Move through a clear, structured curriculum built for beginner-to-practical proficiency.",
-  },
-  {
-    step: "03",
-    title: "Build Real Projects",
-    description:
-      "Apply every lesson to hands-on projects with mentorship from working professionals.",
-  },
-  {
-    step: "04",
-    title: "Launch Your Portfolio",
-    description:
-      "Graduate with a portfolio and career-focused outcomes, ready for your next step.",
+    title: "Testing and iteration",
+    description: "Refining with real feedback until it works.",
   },
 ];
 
-export const academyTracks = [
-  "UI/UX Design",
-  "Web & App Development",
-  "Product Management",
-  "Photography & Media",
-  "Brand & Visual Identity",
-  "Content & Creative Production",
-];
-
+// ─────────────────────────────────────────────────────────────
+// MANAGEMENT TEAM  (About page → "Management Team")
+//   name  : the person's name
+//   role  : their post / title
+//   photo : path to a picture inside the /public folder, e.g. "/team/ada-obi.jpg"
+//           (leave as null to show the placeholder)
+// Put the picture files in  public/team/  and list them here.
+// ─────────────────────────────────────────────────────────────
 export const team = [
-  {
-    role: "Founder & Executive Director",
-    purpose: "Sets the vision, strategy and direction for the whole ecosystem.",
-    name: "Add Name",
-    photo: null,
-  },
-  {
-    role: "Creative Director",
-    purpose:
-      "Leads brand, content direction and creative standards across every project.",
-    name: "Add Name",
-    photo: null,
-  },
-  {
-    role: "Academy Director",
-    purpose: "Oversees the Academy — curricula, mentors and learning outcomes.",
-    name: "Add Name",
-    photo: null,
-  },
-  {
-    role: "Operations Manager",
-    purpose: "Keeps systems, teams and projects running smoothly day to day.",
-    name: "Add Name",
-    photo: null,
-  },
-  {
-    role: "Community & Partnerships Manager",
-    purpose: "Builds the relationships that connect Kreative Korner to its community.",
-    name: "Add Name",
-    photo: null,
-  },
-  {
-    role: "Media Lead",
-    purpose: "Leads photography, videography and digital storytelling.",
-    name: "Add Name",
-    photo: null,
-  },
+  { name: "Add Name", role: "Founder & Executive Director", photo: null },
+  { name: "Add Name", role: "Creative Director", photo: null },
+  { name: "Add Name", role: "Head of Talent Development", photo: null },
+  { name: "Add Name", role: "Operations Manager", photo: null },
+  { name: "Add Name", role: "Community & Partnerships Manager", photo: null },
+  { name: "Add Name", role: "Media Lead", photo: null },
+];
+
+// ─────────────────────────────────────────────────────────────
+// PARTNERS  (Home page, just above the footer)
+//   name : partner name (shown if there is no logo)
+//   logo : path to a logo inside /public, e.g. "/partners/acme.png"
+//   url  : optional website link
+// Put logo files in  public/partners/  and list them here.
+// ─────────────────────────────────────────────────────────────
+export const partners = [
+  { name: "Partner name", logo: null, url: "" },
+  { name: "Partner name", logo: null, url: "" },
+  { name: "Partner name", logo: null, url: "" },
+  { name: "Partner name", logo: null, url: "" },
+  { name: "Partner name", logo: null, url: "" },
+  { name: "Partner name", logo: null, url: "" },
 ];
 
 export const faqs = [
   {
-    q: "Do you work with individuals or only businesses?",
-    a: "Both. We design and build for startups and tech-driven brands, and we also offer photography, videography and creative production for individuals — weddings, personal shoots and events.",
+    q: "Who does Kreative Korner serve?",
+    a: "Four audiences: startups and businesses, individuals and creatives, emerging technology and creative talent, and communities and problem owners facing challenges that creativity, technology and innovation can address.",
   },
   {
-    q: "How often does the Academy run?",
-    a: "Quarterly. Each cohort follows a structured roadmap with expert-led sessions, hands-on projects and mentorship from professionals working in the field.",
+    q: "Are you an agency, a tech company, or a training platform?",
+    a: "None of these on its own. Kreative Korner is an ecosystem where creative services, technology development, talent building and innovation come together to create, build, learn and solve.",
   },
   {
-    q: "What if I’m a complete beginner?",
-    a: "Our learning roadmaps are built to take you from beginner foundations to practical proficiency, with mentorship throughout — no prior experience required.",
+    q: "I’m just starting out. Can I learn with Kreative Korner?",
+    a: "Yes. Our Learn pillar is built for aspiring and developing professionals, with structured training, practical projects, mentorship, portfolio development and career development.",
   },
   {
-    q: "Can you handle a project from branding through to a finished app?",
-    a: "Yes. We work across the full journey — brand identity, UI/UX, and web & app development — so your brand and product speak the same language.",
+    q: "I have a problem I think technology could solve. Can you help?",
+    a: "That is what our Build pillar is for. We start with problem research and opportunity discovery, then move through ideation, validation, prototyping, development, testing and iteration.",
   },
+];
+
+export const contactInterests = [
+  "Creative & Technology Services",
+  "Innovation & Solution Development",
+  "Talent Development & Training",
+  "Community & Collaboration",
+  "Partnership",
+  "Something else",
 ];
 
 export const posts = [
@@ -297,19 +269,19 @@ export const posts = [
     ],
   },
   {
-    slug: "inside-our-academy-from-beginners-to-builders",
-    title: "Inside the Academy: From Beginners to Builders",
+    slug: "inside-our-learn-programmes-from-beginners-to-builders",
+    title: "From Beginners to Builders: How We Develop Talent",
     excerpt:
-      "A look at how a Kreative Korner cohort actually runs — and why mentorship matters more than the curriculum.",
+      "A look at how Kreative Korner develops talent — and why mentorship matters more than the curriculum.",
     date: "2026-05-08",
     readTime: "5 min read",
     pillar: "education",
-    category: "Academy",
+    category: "Learn",
     body: [
-      "Every quarter, a new group of people walk into the Academy with wildly different starting points — some have never opened a design tool, others are switching careers entirely. By the end of the cohort, most of them are shipping real, defensible work.",
-      "The curriculum matters, but it’s not the secret. The roadmap gets people through the fundamentals; the mentorship is what gets them through the moments where they’re stuck and ready to quit. Every track pairs learners with someone actively working in the field, not just someone who once was.",
-      "We design every track around one rule: you should be able to point at something real by the end. Not a toy exercise — a portfolio piece you could actually show a client or an employer. That’s the bar.",
-      "If you’ve been thinking about a career switch into tech or creative work, the hardest part is usually just starting. The next cohort is the easiest place we know to do that.",
+      "People come to Kreative Korner to learn with wildly different starting points — some have never opened a design tool, others are switching careers entirely. By the end, most of them are shipping real, defensible work.",
+      "The curriculum matters, but it’s not the secret. The roadmap gets people through the fundamentals; the mentorship is what gets them through the moments where they’re stuck and ready to quit. Every learning path pairs people with someone actively working in the field, not just someone who once was.",
+      "We design every learning path around one rule: you should be able to point at something real by the end. Not a toy exercise — a portfolio piece you could actually show a client or an employer. That’s the bar.",
+      "If you’ve been thinking about a career switch into tech or creative work, the hardest part is usually just starting. Our Learn pillar is the easiest place we know to do that.",
     ],
   },
   {
@@ -359,62 +331,6 @@ export const posts = [
       "Third, we look for range without losing a point of view — work that adapts to different briefs but still feels like it came from the same person. Fourth, feedback handling — how someone talks about a critique they received tells us more than the work itself.",
       "And fifth, simply: do they explain their work like a person, not a buzzword generator. If someone can tell us why a decision works in plain language, the design skills are usually trainable. The judgment is the rare part.",
     ],
-  },
-];
-
-export const testimonials = [
-  {
-    quote:
-      "They didn’t just redesign our brand — they figured out what we were actually trying to say. Six months later, people still bring up the new identity unprompted.",
-    name: "Funmi A.",
-    role: "Founder, a D2C skincare brand",
-    pillar: "creative",
-    rating: 5,
-  },
-  {
-    quote:
-      "I went into the Academy’s UI/UX track with zero design background. Three months later I had a portfolio I was actually proud of, and a job offer two weeks after graduating.",
-    name: "Tobi O.",
-    role: "Academy graduate, UI/UX track",
-    pillar: "education",
-    rating: 5,
-  },
-  {
-    quote:
-      "Fast, sharp, and they actually shipped on the timeline they promised — which, in this industry, should not feel as rare as it does.",
-    name: "Chidi E.",
-    role: "CTO, logistics startup",
-    pillar: "tech",
-    rating: 5,
-  },
-  {
-    quote:
-      "Our wedding photos look like they belong in a magazine, not a phone gallery. Worth every kobo.",
-    name: "Aisha & Daniel",
-    role: "Wedding photography client",
-    pillar: "creative",
-    rating: 5,
-  },
-];
-
-export const facts = [
-  {
-    value: 7,
-    suffix: "+",
-    label: "Creative & tech services",
-    pillar: "creative",
-  },
-  {
-    value: 4,
-    suffix: "x",
-    label: "Academy cohorts a year",
-    pillar: "education",
-  },
-  {
-    value: 100,
-    suffix: "%",
-    label: "Projects delivered on scope",
-    pillar: "tech",
   },
 ];
 
@@ -474,6 +390,7 @@ export const navItems = [
     to: "/about",
     children: [
       { label: "About Us", to: "/about" },
+      { label: "Management Team", to: "/about#team" },
       { label: "Values & Beliefs", to: "/values" },
       { label: "Who We Serve", to: "/who-we-serve" },
     ],
@@ -486,7 +403,6 @@ export const navItems = [
       ...ecoPillars.map((p) => ({ label: `${p.label} — ${p.title}`, to: p.to })),
     ],
   },
-  { label: "Academy", to: "/academy" },
   { label: "Journal", to: "/blog" },
   { label: "Contact", to: "/contact" },
 ];

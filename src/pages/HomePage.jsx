@@ -3,54 +3,55 @@ import { Link } from "react-router-dom";
 import CountUp from "../components/CountUp";
 import {
   aboutIntro,
-  facts,
-  pillars,
+  ecoPillars,
+  learnFeatures,
+  outcomes,
   posts,
   services,
-  testimonials,
+  simpleTerms,
   values,
 } from "../data/siteData";
 import Marquee from "../components/Marquee";
 import ServiceCard from "../components/ServiceCard";
 import Scallop from "../components/Scallop";
-import FactCard from "../components/FactCard";
-import TestimonialCard from "../components/TestimonialCard";
 import BlogCard from "../components/BlogCard";
 import Sections from "../components/Sections";
+import Partners from "../components/Partners";
 import { audienceBlock, beliefsBlock, pillarsBlock } from "../data/pages";
-const cardRotations = [-2, 1.5, -1.5, 2];
+
 const whyChooseUs = [
   {
     icon: "🎨",
-    title: "Brand & Creative",
-    desc: "Identity, photography, motion and creative direction for brands that want to be felt.",
+    title: "Create",
+    desc: "Brand identity, UI/UX, web and app development, photography, motion and content.",
   },
   {
-    icon: "💻",
-    title: "Tech & Product",
-    desc: "UI/UX design, web and app development built for humans, not just screens.",
+    icon: "💡",
+    title: "Build",
+    desc: "Practical, technology-driven solutions to real problems, built to solve.",
   },
   {
     icon: "🎓",
-    title: "Academy Training",
-    desc: "Quarterly cohorts with real mentors, real projects and career-ready portfolios.",
-  },
-  {
-    icon: "🚀",
-    title: "End-to-End Delivery",
-    desc: "From strategy to execution — we own the brief and see it through.",
+    title: "Learn",
+    desc: "Structured training, mentorship and portfolio development for emerging talent.",
   },
   {
     icon: "🤝",
-    title: "Partnership First",
-    desc: "We work with you, not just for you. Transparent process, honest communication.",
+    title: "Connect",
+    desc: "A community of creatives, developers, innovators and entrepreneurs.",
   },
   {
-    icon: "📈",
-    title: "Scalable Systems",
-    desc: "Everything we build is designed to grow with you — not outgrown in six months.",
+    icon: "🌍",
+    title: "Built for Africa",
+    desc: "African challenges inspire African solutions, and African talent builds them.",
+  },
+  {
+    icon: "🧭",
+    title: "An Ecosystem, Not Just an Agency",
+    desc: "People, ideas, creativity and technology come together to create, build, learn and solve.",
   },
 ];
+
 export default function HomePage() {
   return (
     <>
@@ -58,41 +59,40 @@ export default function HomePage() {
         <div className="wrap">
           <div className="hero__grid">
             <div>
-              <div className="hero__kicker">✦ Creative · Technology · Education</div>
+              <div className="hero__kicker">✦ Create · Build · Learn · Solve</div>
               <h1 className="hero__title">
-                Where ideas, brands and people <em>grow</em> with clarity.
+                Building the future through <em>creativity</em> &amp; technology.
               </h1>
               <p className="hero__lede">
-                Kreative Korner is a creative and technology ecosystem — we build digital
-                products, shape brands, capture stories, and train the next generation of
-                tech and creative talent.
+                Kreative Korner is a creative and technology ecosystem operating at the
+                intersection of creativity, technology, education, and innovation.
               </p>
               <div className="hero__ctas">
-                <Link to="/contact" className="btn btn-primary btn-lg">
-                  Start a Project →
+                <Link to="/services" className="btn btn-primary btn-lg">
+                  Explore What We Do →
                 </Link>
-                <Link to="/academy" className="btn btn-outline-light btn-lg">
-                  Join the Academy
+                <Link to="/contact" className="btn btn-outline-light btn-lg">
+                  Work With Us
                 </Link>
               </div>
               <div className="hero__stats">
                 <div className="hero__stat">
                   <strong>
-                    <CountUp target={3} />
+                    <CountUp target={4} />
                   </strong>
-                  <span>Pillars under one roof</span>
+                  <span>Pillars, one ecosystem</span>
                 </div>
                 <div className="hero__stat">
                   <strong>
-                    <CountUp target={4} suffix="×" />
+                    <CountUp target={7} />
                   </strong>
-                  <span>Academy cohorts a year</span>
+                  <span>Creative &amp; tech services</span>
                 </div>
                 <div className="hero__stat">
                   <strong>
-                    <CountUp target={7} suffix="+" />
+                    <CountUp target={6} />
                   </strong>
-                  <span>Services offered</span>
+                  <span>Ways we develop talent</span>
                 </div>
               </div>
             </div>
@@ -104,19 +104,9 @@ export default function HomePage() {
                 <img src={logoMark} alt="Kreative Korner" className="hero__mark-img" />
               </div>
               <div className="hero__pillar-tags" aria-hidden="true">
-                {pillars.map((pillar) => (
+                {ecoPillars.map((pillar) => (
                   <span key={pillar.id} className="hero__pillar-tag">
-                    <span
-                      className="dot"
-                      style={{
-                        background:
-                          pillar.id === "creative"
-                            ? "var(--brand-copper)"
-                            : pillar.id === "tech"
-                              ? "#8ad4c2"
-                              : "var(--brand-gold)",
-                      }}
-                    />
+                    <span className="dot" style={{ background: pillar.dot }} />
                     {pillar.label}
                   </span>
                 ))}
@@ -126,35 +116,24 @@ export default function HomePage() {
         </div>
         <div className="wrap">
           <div
-            className="pillar-strip"
+            className="pillar-strip pillar-strip--4"
             style={{
               marginTop: "clamp(2.5rem, 5vw, 4rem)",
             }}
           >
-            {pillars.map((pillar) => (
-              <div key={pillar.id} className="pillar-strip__item">
-                <span
-                  className="pillar-strip__dot"
-                  style={{
-                    background:
-                      pillar.id === "creative"
-                        ? "var(--brand-copper)"
-                        : pillar.id === "tech"
-                          ? "#8ad4c2"
-                          : "var(--brand-gold)",
-                  }}
-                />
+            {ecoPillars.map((pillar) => (
+              <Link key={pillar.id} to={pillar.to} className="pillar-strip__item">
+                <span className="pillar-strip__dot" style={{ background: pillar.dot }} />
                 <div>
                   <div className="pillar-strip__title">{pillar.label}</div>
-                  <div className="pillar-strip__desc">{pillar.description}</div>
+                  <div className="pillar-strip__desc">{pillar.title}</div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
       </section>
       <Marquee dark />
-      <Sections sections={[pillarsBlock, audienceBlock, beliefsBlock]} />
       <section className="section bg-white">
         <div className="wrap">
           <div className="split">
@@ -173,7 +152,7 @@ export default function HomePage() {
                   marginBottom: "1.25rem",
                 }}
               >
-                {aboutIntro.intro}
+                Beyond providing services, we are building an ecosystem.
               </h2>
               <p
                 style={{
@@ -182,7 +161,7 @@ export default function HomePage() {
                   marginBottom: "2rem",
                 }}
               >
-                {aboutIntro.body[0]}
+                {aboutIntro.body[0]} {aboutIntro.closing}
               </p>
               <Link to="/about" className="btn btn-outline-dark">
                 Learn more →
@@ -208,7 +187,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <section className="section bg-subtle">
+      <Sections sections={[pillarsBlock]} />
+      <section className="section bg-white">
         <div className="wrap">
           <div className="section-head-row">
             <div>
@@ -218,10 +198,10 @@ export default function HomePage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                What We Do
+                Create
               </p>
               <h2 className="display display--md">
-                Creative & tech services built to be used.
+                Creative &amp; technology services built to be used.
               </h2>
             </div>
             <Link to="/services" className="btn btn-outline-dark">
@@ -235,7 +215,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <Scallop from="var(--bg-subtle)" to="#f0ddc8" />
+      <Scallop from="var(--bg)" to="#f0ddc8" />
       <section className="section bg-copper">
         <div className="wrap">
           <div className="section-head center">
@@ -245,7 +225,7 @@ export default function HomePage() {
                 marginBottom: "0.75rem",
               }}
             >
-              The Numbers
+              Our Goal
             </p>
             <h2
               className="display display--md section-head__title"
@@ -253,14 +233,16 @@ export default function HomePage() {
                 margin: "0 auto",
               }}
             >
-              A small studio, doing a lot at once.
+              An ecosystem where…
             </h2>
           </div>
-          <div className="grid cols-3 gap-6">
-            {facts.map((fact) => (
-              <FactCard key={fact.label} {...fact} />
+          <ul className="grid cols-3 gap-4 tiles">
+            {outcomes.map((outcome) => (
+              <li key={outcome} className="tile">
+                {outcome}
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
       <Scallop from="#f0ddc8" to="var(--bg)" flip />
@@ -289,8 +271,8 @@ export default function HomePage() {
                 margin: "1rem auto 0",
               }}
             >
-              A complete creative and technology ecosystem — strategy, design, development
-              and education, all in one place.
+              Creative services, technology development, talent building and innovation —
+              working together as one ecosystem.
             </p>
           </div>
           <div className="grid cols-3 gap-6">
@@ -317,7 +299,7 @@ export default function HomePage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                Kreative Korner Academy
+                Learn · Talent Development
               </p>
               <h2
                 className="display display--md"
@@ -326,7 +308,7 @@ export default function HomePage() {
                   marginBottom: "1.25rem",
                 }}
               >
-                Quarterly cohorts. Real mentors. Real portfolios.
+                Skills, mentorship and real projects.
               </h2>
               <p
                 style={{
@@ -336,8 +318,8 @@ export default function HomePage() {
                   maxWidth: "42ch",
                 }}
               >
-                Structured learning paths for anyone who wants to break into tech and
-                creative fields — from beginner to career-ready in one cohort.
+                We equip emerging professionals with the knowledge, skills, and experience
+                needed to participate in the creative and technology economy.
               </p>
               <div
                 style={{
@@ -346,25 +328,18 @@ export default function HomePage() {
                   flexWrap: "wrap",
                 }}
               >
-                <Link to="/academy" className="btn btn-primary btn-lg">
-                  Explore Tracks →
+                <Link to="/learn" className="btn btn-primary btn-lg">
+                  Explore Learn →
                 </Link>
                 <Link to="/contact" className="btn btn-outline-light btn-lg">
-                  Apply Now
+                  Ask About Training
                 </Link>
               </div>
             </div>
             <div className="skill-grid">
-              {[
-                "UI/UX Design",
-                "Web Development",
-                "Product Management",
-                "Brand Identity",
-                "Photography & Media",
-                "Content Production",
-              ].map((skill) => (
+              {learnFeatures.map((feature) => (
                 <span
-                  key={skill}
+                  key={feature.title}
                   style={{
                     background: "rgba(246,241,228,0.08)",
                     border: "1px solid var(--chrome-line)",
@@ -375,13 +350,14 @@ export default function HomePage() {
                     fontWeight: 600,
                   }}
                 >
-                  {skill}
+                  {feature.title}
                 </span>
               ))}
             </div>
           </div>
         </div>
       </section>
+      <Sections sections={[audienceBlock, beliefsBlock]} />
       <section className="section bg-subtle">
         <div className="wrap">
           <div className="section-head center">
@@ -410,6 +386,11 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+          <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
+            <Link to="/values" className="btn btn-outline-dark">
+              All values &amp; beliefs →
+            </Link>
+          </div>
         </div>
       </section>
       <section className="section bg-white">
@@ -421,7 +402,7 @@ export default function HomePage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Real Feedback
+              In Simple Terms
             </p>
             <h2
               className="display display--md section-head__title"
@@ -429,18 +410,16 @@ export default function HomePage() {
                 margin: "0 auto",
               }}
             >
-              What clients & graduates say.
+              What it comes down to.
             </h2>
           </div>
-          <div className="grid cols-2 gap-6">
-            {testimonials.map((testimonial, index) => (
-              <TestimonialCard
-                key={testimonial.name}
-                {...testimonial}
-                rotate={cardRotations[index % cardRotations.length]}
-              />
+          <ul className="grid cols-4 gap-4 tiles">
+            {simpleTerms.map((line) => (
+              <li key={line} className="tile">
+                {line}
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
       <section className="section bg-subtle">
@@ -456,7 +435,7 @@ export default function HomePage() {
                 From the Journal
               </p>
               <h2 className="display display--md">
-                Notes on building, branding & learning.
+                Notes on building, branding &amp; learning.
               </h2>
             </div>
             <Link to="/blog" className="btn btn-outline-dark">
@@ -501,8 +480,8 @@ export default function HomePage() {
               marginBottom: "2rem",
             }}
           >
-            New cohort openings, project showcases, and notes from the studio — straight
-            to your inbox.
+            News, programmes and opportunities from the ecosystem — straight to your
+            inbox.
           </p>
           <div
             style={{
@@ -536,7 +515,7 @@ export default function HomePage() {
                 Ready?
               </p>
               <h2 className="cta-banner__title">
-                Have a project, a brand, or a skill to build? Let’s talk.
+                Have an idea or a problem worth solving? Let’s build it.
               </h2>
             </div>
             <Link to="/contact" className="btn btn-primary btn-lg">
@@ -545,6 +524,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      <Partners />
     </>
   );
 }

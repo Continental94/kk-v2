@@ -1,5 +1,5 @@
 import logoMark from "../assets/mark-white.png";
-import { academyFeatures, services } from "../data/siteData";
+import { buildSteps, learnFeatures, services } from "../data/siteData";
 import ServiceCard from "../components/ServiceCard";
 import { Link } from "react-router-dom";
 import Sections from "../components/Sections";
@@ -27,7 +27,7 @@ export default function ServicesPage() {
               marginBottom: "1.25rem",
             }}
           >
-            Creative & tech services built to be used.
+            Creative &amp; technology services built to be used.
           </h1>
           <p
             style={{
@@ -36,8 +36,8 @@ export default function ServicesPage() {
               lineHeight: 1.65,
             }}
           >
-            Two ways to work with Kreative Korner: hire us to build, or train with us to
-            build it yourself.
+            Creative services, technology development, talent building and innovation —
+            four pillars working together as one ecosystem.
           </p>
         </div>
       </section>
@@ -51,9 +51,9 @@ export default function ServicesPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              For Businesses, Brands & Individuals
+              Create · For Businesses, Organizations, Startups &amp; Individuals
             </p>
-            <h2 className="display display--md">Creative & Tech Services</h2>
+            <h2 className="display display--md">Creative &amp; Technology Services</h2>
           </div>
           <div className="grid cols-3 gap-6">
             {services.map((service) => (
@@ -72,7 +72,7 @@ export default function ServicesPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              For Future Tech & Creative Professionals
+              Learn · For Emerging Professionals
             </p>
             <h2
               className="display display--md"
@@ -80,11 +80,11 @@ export default function ServicesPage() {
                 color: "var(--on-chrome)",
               }}
             >
-              Quarterly Training & Skill Development
+              Talent Development
             </h2>
           </div>
           <div className="grid cols-3 gap-6">
-            {academyFeatures.map((feature) => (
+            {learnFeatures.map((feature) => (
               <div
                 key={feature.title}
                 style={{
@@ -121,8 +121,8 @@ export default function ServicesPage() {
               marginTop: "2.5rem",
             }}
           >
-            <Link to="/academy" className="btn btn-primary">
-              See the Academy →
+            <Link to="/learn" className="btn btn-primary">
+              Explore Learn →
             </Link>
           </div>
         </div>
@@ -136,7 +136,7 @@ export default function ServicesPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              How It Works
+              Build · How We Build
             </p>
             <h2
               className="display display--md section-head__title"
@@ -144,44 +144,33 @@ export default function ServicesPage() {
                 margin: "0 auto",
               }}
             >
-              Tell us where you are. We’ll meet you there.
+              From a real problem to a working product.
             </h2>
           </div>
-          <div className="grid cols-3 gap-6">
-            {[
-              [
-                "Step 1",
-                "Tell us your goal",
-                "A brand, a product, a shoot, or a skill — share what you want to build.",
-              ],
-              [
-                "Step 2",
-                "We scope it together",
-                "A short call or message to align on scope, timeline and outcome.",
-              ],
-              [
-                "Step 3",
-                "We build, you grow",
-                "We get to work — and keep you in the loop the whole way through.",
-              ],
-            ].map(([step, title, description]) => (
-              <div key={step} className="svc-card">
+          <div className="grid cols-4 gap-6">
+            {buildSteps.map((step, index) => (
+              <div key={step.title} className="svc-card">
                 <span
                   style={{
                     fontFamily: "var(--font-mono)",
                     fontSize: "var(--step--1)",
-                    color: "var(--brand-copper)",
+                    color: "var(--brand-copper-dark)",
                     fontWeight: 700,
                     display: "block",
                     marginBottom: "0.75rem",
                   }}
                 >
-                  {step}
+                  {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="svc-card__title">{title}</h3>
-                <p className="svc-card__desc">{description}</p>
+                <h3 className="svc-card__title">{step.title}</h3>
+                <p className="svc-card__desc">{step.description}</p>
               </div>
             ))}
+          </div>
+          <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
+            <Link to="/build" className="btn btn-outline-dark">
+              Explore Build →
+            </Link>
           </div>
         </div>
       </section>

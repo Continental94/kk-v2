@@ -591,3 +591,30 @@ export const aboutLinksBlock = {
     },
   ],
 };
+
+// Extra sections shown on the About page (same wording as the blueprint).
+export const whyExistBlock = {
+  type: "split",
+  bg: "subtle",
+  reverse: true,
+  media: "copper",
+  label: "Why We Exist",
+  title: "To bridge the gap between ideas and execution.",
+  paragraphs: [
+    "Africa has talented people, creative ideas, and growing technological opportunities. Yet there remains a gap between ideas and execution, talent and opportunity, and problems and locally relevant solutions.",
+    "We create an environment where people can develop skills, businesses can access creative and technological capabilities, and teams can come together to transform problems and ideas into practical solutions.",
+    "We believe the future should not only be consumed. It should be created.",
+  ],
+};
+
+export const positioningBlock = {
+  type: "split",
+  bg: "white",
+  media: "mixed",
+  label: "Our Positioning",
+  title: "Not just an agency. An ecosystem.",
+  paragraphs: [
+    "Kreative Korner is an African creative and technology ecosystem that combines creative services, technology development, talent building, and innovation to help people and businesses grow while creating practical solutions to real world problems.",
+    "We are not simply a creative agency, technology company, or training platform. We are an ecosystem where people, ideas, creativity, and technology come together to create, build, learn, and solve.",
+  ],
+};

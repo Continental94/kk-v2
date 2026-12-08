@@ -11,38 +11,17 @@ import {
 } from "../data/siteData";
 import { Link } from "react-router-dom";
 import Sections from "../components/Sections";
-import { aboutLinksBlock } from "../data/pages";
-function getTeamInitials(name) {
-  if (!name || name === "Add Name") return "?";
-  let parts = name.trim().split(/\s+/);
+import { aboutLinksBlock, positioningBlock, whyExistBlock } from "../data/pages";
+function TeamCard({ name, role, photo }) {
   return (
-    (parts[0]?.[0] || "") + (parts.length > 1 ? parts[parts.length - 1][0] : "")
-  ).toUpperCase();
-}
-function TeamCard({ name, role, purpose, photo }) {
-  return (
-    <div className="team-card">
-      {photo ? (
-        <img
-          src={photo}
-          alt={name}
-          className="team-card__avatar"
-          style={{
-            borderRadius: "50%",
-            width: 60,
-            height: 60,
-            objectFit: "cover",
-            marginBottom: "1rem",
-          }}
-        />
-      ) : (
-        <div className="team-card__avatar">
-          <span>{getTeamInitials(name)}</span>
-        </div>
-      )}
-      <div className="team-card__role">{role}</div>
-      <span className="team-card__name">{name}</span>
-      <p className="team-card__purpose">{purpose}</p>
+    <div className="mgmt-card">
+      <div className={`mgmt-card__photo ${photo ? "" : "mgmt-card__photo--empty"}`}>
+        <img src={photo || logoMark} alt={photo ? name : ""} loading="lazy" />
+      </div>
+      <div>
+        <div className="mgmt-card__name">{name}</div>
+        <div className="mgmt-card__role">{role}</div>
+      </div>
     </div>
   );
 }
@@ -139,6 +118,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <Sections sections={[whyExistBlock, positioningBlock]} />
       <section className="section bg-teal">
         <div className="wrap">
           <div className="split reverse">
@@ -265,7 +245,7 @@ export default function AboutPage() {
             >
               Our Values
             </p>
-            <h2 className="display display--md">The principles behind every project.</h2>
+            <h2 className="display display--md">The principles behind how we work.</h2>
           </div>
           <div>
             {values.map((value) => (
@@ -288,7 +268,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-      <section className="section bg-white">
+      <section className="section bg-white" id="team">
         <div className="wrap">
           <div className="section-head">
             <p
@@ -297,17 +277,17 @@ export default function AboutPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Leadership
+              Management Team
             </p>
             <h2 className="display display--md">The people steering Kreative Korner.</h2>
             <p className="section-head__lede">
-              A quick snapshot of who leads what. Swap in real names and photos as your
-              team grows.
+              The leaders guiding our vision, our creative work, our talent programmes and
+              our community.
             </p>
           </div>
           <div className="grid cols-3 gap-6">
-            {team.map((member) => (
-              <TeamCard key={member.role} {...member} />
+            {team.map((member, index) => (
+              <TeamCard key={`${member.role}-${index}`} {...member} />
             ))}
           </div>
         </div>

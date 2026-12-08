@@ -33,8 +33,8 @@ export default function BlogPage() {
               lineHeight: 1.65,
             }}
           >
-            Short, practical writing from the Kreative Korner team — on projects, the
-            Academy, and what we’re noticing in the field.
+            Short, practical writing from the Kreative Korner team — on creativity,
+            technology, learning and building solutions.
           </p>
         </div>
       </section>
