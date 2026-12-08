@@ -287,7 +287,7 @@ export default function AboutPage() {
             >
               Management Team
             </p>
-            <h2 className="display display--md">The people steering Kreative Korner.</h2>
+            <h2 className="display display--md">Kreative Korner Leadership.</h2>
             <p className="section-head__lede">
               The leaders guiding our vision, our creative work, our talent programmes and
               our community.
