@@ -208,7 +208,7 @@ export const team = [
   { name: "Mr. David Akande", role: "Chief Innovation Officer", photo: "/team/david-akande.jpg" },
   { name: "Ms. Obidinma Nmesoma", role: "Chief Marketing Officer", photo: "/team/obidinma-nmesoma.jpg" },
   { name: "Mr. Victor Prince", role: "Chief Revenue Officer", photo: "/team/victor-prince.jpg" },
-  { name: "Mr. Elom Promise", role: "Media Team Member", photo: "/team/elom_promise.jpeg" },
+  { name: "Mr. Elom Promise", role: "Media Team Member", photo: "/team/elom-promise.jpeg" },
 ];
 
 // ─────────────────────────────────────────────────────────────
