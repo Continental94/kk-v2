@@ -199,12 +199,12 @@ export const buildSteps = [
 // Put the picture files in  public/team/  and list them here.
 // ─────────────────────────────────────────────────────────────
 export const team = [
-  { name: "Engr. Omotayo B.", role: "Chief Executive Officer", photo: "/team/omotayo-badmus.jpg" },
+  { name: "Engr. Omotayo B.", role: "Chief Executive Officer", photo: "/team/omotayo-badmus.jpeg" },
   { name: "Ms. Oluwaseyifunmi Salu", role: "General Secretary", photo: "/team/oluwaseyifunmi-salu.jpg" },
   { name: "Ms. Felix Francisca C.", role: "Human Resource Manager", photo: "/team/felix-francisca.jpg" },
-  { name: "Ms. John Deborah Ikpe", role: "Chief Financial Officer", photo: "/team/john-deborah-ikpe.jpg" },
+  { name: "Ms. John Deborah Ikpe", role: "Chief Financial Officer", photo: "/team/john-deborah-ikpe.jpeg" },
   { name: "Engr. Patrick Timothy", role: "Chief Operations Officer", photo: "/team/patrick-timothy.jpg" },
-  { name: "Mr. Onabanjo Ayoola", role: "Academic Coordinator", photo: "/team/onabanjo-ayoola.jpg" },
+  { name: "Mr. Onabanjo Ayoola", role: "Academic Coordinator", photo: "/team/onabanjo-ayoola.jpeg" },
   { name: "Mr. David Akande", role: "Chief Innovation Officer", photo: "/team/david-akande.jpg" },
   { name: "Ms. Obidinma Nmesoma", role: "Chief Marketing Officer", photo: "/team/obidinma-nmesoma.jpg" },
   { name: "Mr. Victor Prince", role: "Chief Revenue Officer", photo: "/team/victor-prince.jpg" },
