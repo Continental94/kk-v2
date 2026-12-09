@@ -206,7 +206,7 @@ export const team = [
   { tier: "exec", name: "Ms. Obidinma Nmesoma", role: "Chief Marketing Officer", dept: "Marketing · Brand · Communications", photo: "/team/obidinma-nmesoma.jpg" },
   { tier: "exec", name: "Mr. Victor Prince", role: "Chief Revenue Officer", dept: "Business development · Sales · Revenue", photo: "/team/victor-prince.jpeg" },
   { tier: "support", name: "Mr. Onabanjo Ayoola", role: "Academic Coordinator", dept: "", photo: "/team/onabanjo-ayoola.jpeg" },
-  { tier: "support", name: "Ms. Felix Francisca C.", role: "Human Resource Manager", dept: "", photo: "/team/felix-francisca.jpg" },
+  { tier: "support", name: "Ms. Felix Francisca C.", role: "Human Resource Manager", dept: "", photo: "/team/felix-francisca.jpeg" },
   { tier: "support", name: "Ms. Oluwaseyifunmi Salu", role: "General Secretary", dept: "", photo: "/team/oluwaseyifunmi-salu.jpg" },
 ];
 
