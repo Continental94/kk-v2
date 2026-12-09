@@ -321,21 +321,7 @@ export default function AboutPage() {
               </div>
             </div>
           )}
-          <div className="org__comm">
-            <h3 className="org__comm-title">Channel of communication</h3>
-            <ol className="org__comm-list">
-              {channels.map(([t, d]) => (
-                <li key={t}>
-                  <strong>{t}</strong>
-                  <span>{d}</span>
-                </li>
-              ))}
-            </ol>
-            <p className="org__guide">
-              <strong>Guiding principle:</strong> communicate through the appropriate
-              reporting line, collaborate across teams, and escalate promptly when necessary.
-            </p>
-          </div>
+          
         </div>
       </section>
       <section className="section bg-subtle">
