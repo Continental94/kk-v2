@@ -306,10 +306,7 @@ export default function AboutPage() {
                 </div>
               ))}
             </div>
-            <p className="org__note">
-              Each executive leads their functional area and reports to the Founder / Chief
-              Executive Officer.
-            </p>
+
           </div>
           {team.some((m) => m.tier === "support") && (
             <div className="org__support">
