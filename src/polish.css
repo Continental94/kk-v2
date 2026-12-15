@@ -1,0 +1,32 @@
+/* Page transitions and small finishing touches */
+html { scroll-padding-top: 110px; }
+.page-enter { animation: page-in 0.45s cubic-bezier(0.22, 0.61, 0.36, 1) both; }
+@keyframes page-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--brand-copper); outline-offset: 3px; border-radius: 6px; }
+::selection { background: #c38d5f55; }
+
+.mgmt-card__photo img { transition: transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1); }
+.mgmt-card:hover .mgmt-card__photo img { transform: scale(1.04); }
+.mgmt-card__photo { transition: box-shadow 0.3s, transform 0.3s; }
+.mgmt-card:hover .mgmt-card__photo { box-shadow: 0 18px 36px -14px #0e282066; transform: translateY(-3px); }
+
+.social-row a { transition: transform 0.2s, border-color 0.15s, color 0.15s, background 0.15s; }
+.social-row a:hover { transform: translateY(-2px); }
+
+@media (hover: hover) {
+  .btn { transition: transform 0.2s, box-shadow 0.2s, background 0.15s, color 0.15s, border-color 0.15s; }
+  .btn:hover { transform: translateY(-2px); }
+}
+
+/* finer tablet / phone layout */
+@media (width<=1080px) and (width>700px) {
+  .hero__title { max-width: 18ch; }
+}
+@media (width<=600px) {
+  .hero__ctas { flex-direction: column; align-items: stretch; }
+  .hero__ctas .btn { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-enter { animation: none; }
+}

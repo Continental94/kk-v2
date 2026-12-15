@@ -12,6 +12,8 @@ import HomePage from "./pages/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ServicesPage from "./pages/ServicesPage";
 import { pages } from "./data/pages";
+import Motion from "./components/Motion";
+import "./polish.css";
 
 // Scroll to the top on page change, or to the #anchor when the link has one.
 function ScrollManager() {
@@ -39,12 +41,14 @@ function Page({ page }) {
 }
 
 export default function App() {
+  const { pathname } = useLocation();
   return (
     <>
       <ScrollManager />
+      <Motion />
       <AnnouncementBar />
       <Navbar />
-      <main>
+      <main key={pathname} className="page-enter">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />

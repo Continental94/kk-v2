@@ -1,6 +1,7 @@
 import logoMark from "../assets/mark-white.png";
 import { Link } from "react-router-dom";
 import CountUp from "../components/CountUp";
+import Hero3D from "../components/Hero3D";
 import {
   aboutIntro,
   ecoPillars,
@@ -97,20 +98,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="hero__visual">
-              <div className="hero__mark-wrap">
-                <div className="hero__mark-ring" />
-                <div className="hero__mark-ring" />
-                <div className="hero__mark-ring" />
-                <img src={logoMark} alt="Kreative Korner" className="hero__mark-img" />
-              </div>
-              <div className="hero__pillar-tags" aria-hidden="true">
-                {ecoPillars.map((pillar) => (
-                  <span key={pillar.id} className="hero__pillar-tag">
-                    <span className="dot" style={{ background: pillar.dot }} />
-                    {pillar.label}
-                  </span>
-                ))}
-              </div>
+              <Hero3D />
             </div>
           </div>
         </div>

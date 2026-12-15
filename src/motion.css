@@ -1,0 +1,24 @@
+/* Scroll reveal */
+.reveal { opacity: 0; translate: 0 26px; transition: opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) var(--rd, 0ms), translate 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) var(--rd, 0ms); }
+.reveal.in { opacity: 1; translate: 0 0; }
+
+/* 3D tilt (set by Motion.jsx) */
+.tilting { transition: transform 0.12s ease-out, box-shadow 0.2s !important; will-change: transform; }
+.pcard, .tile, .svc-card, .blog-card, .partner { transform-style: preserve-3d; }
+
+/* Page headers: slowly turning 3D rings that follow the mouse */
+.page-hdr { position: relative; overflow: hidden; isolation: isolate; background-image: radial-gradient(circle at 86% 45%, #c38d5f24, transparent 46%); }
+.page-hdr::before, .page-hdr::after { content: ""; position: absolute; top: 50%; border-radius: 50%; border: 1px solid #c38d5f3d; pointer-events: none; z-index: -1; transition: translate 0.4s ease-out; }
+.page-hdr::before { width: 420px; height: 420px; margin-top: -210px; right: max(1rem, calc((100vw - 1200px) / 2 - 60px)); animation: hdr-spin-a 30s linear infinite; translate: calc(var(--mx, 0) * -22px) calc(var(--my, 0) * -14px); }
+.page-hdr::after { width: 270px; height: 270px; margin-top: -135px; right: max(4rem, calc((100vw - 1200px) / 2 + 15px)); border-color: #f6f1e426; animation: hdr-spin-b 22s linear infinite reverse; translate: calc(var(--mx, 0) * -34px) calc(var(--my, 0) * -22px); }
+@keyframes hdr-spin-a { from { transform: perspective(900px) rotateX(68deg) rotateZ(0deg); } to { transform: perspective(900px) rotateX(68deg) rotateZ(360deg); } }
+@keyframes hdr-spin-b { from { transform: perspective(900px) rotateY(-22deg) rotateX(66deg) rotateZ(0deg); } to { transform: perspective(900px) rotateY(-22deg) rotateX(66deg) rotateZ(360deg); } }
+.page-hdr__mark { transition: translate 0.4s ease-out; translate: calc(var(--mx, 0) * 10px) calc(var(--my, 0) * 6px); }
+@media (width<=700px) {
+  .page-hdr::before { width: 260px; height: 260px; margin-top: -130px; right: -90px; }
+  .page-hdr::after { width: 170px; height: 170px; margin-top: -85px; right: -30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; translate: none; transition: none; }
+  .page-hdr::before, .page-hdr::after { animation: none; }
+}
