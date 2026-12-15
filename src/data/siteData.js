@@ -3,7 +3,7 @@ export const site = {
   tagline: "Building the Future Through Creativity & Technology.",
   motto: "Create. Build. Learn. Solve.",
   location: "Lagos, Nigeria",
-  email: "crea8ivecornerhq@gmail.com",
+  email: "kreativekornerafrica@gmail.com",
   phone: "+2347041417481",
   social: {
     instagram: "https://www.instagram.com/kreativecrng",

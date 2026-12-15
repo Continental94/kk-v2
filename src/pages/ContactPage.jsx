@@ -2,6 +2,21 @@ import logoMark from "../assets/mark-white.png";
 import { useState } from "react";
 import { contactInterests, faqs, site } from "../data/siteData";
 import { FaqItem } from "./AboutPage";
+const iconPaths = {
+  Instagram:
+    "M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Zm5.2-2.45a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z",
+  TikTok:
+    "M16.6 2h-3.2v13.1a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .8.1V9a6.1 6.1 0 1 0 5.3 6.1V8.6a7.4 7.4 0 0 0 4.4 1.4V6.8a4.3 4.3 0 0 1-4.4-4.8Z",
+  Facebook:
+    "M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.7v3.3h2.7V22h3.1Z",
+};
+function SocialIcon({ name }) {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d={iconPaths[name]} />
+    </svg>
+  );
+}
 const emptyForm = {
   name: "",
   email: "",
@@ -207,19 +222,19 @@ export default function ContactPage() {
                   }}
                 >
                   {[
-                    ["IG", site.social.instagram, "Instagram"],
-                    ["TT", site.social.tiktok, "TikTok"],
-                    ["FB", site.social.facebook, "Facebook"],
-                  ].map(([label, url, full]) => (
+                    ["Instagram", site.social.instagram],
+                    ["TikTok", site.social.tiktok],
+                    ["Facebook", site.social.facebook],
+                  ].map(([name, url]) => (
                     <a
-                      key={label}
+                      key={name}
                       href={url}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={full}
-                      title={full}
+                      aria-label={name}
+                      title={name}
                     >
-                      {label}
+                      <SocialIcon name={name} />
                     </a>
                   ))}
                 </div>
