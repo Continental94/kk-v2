@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import AnnouncementBar from "./components/AnnouncementBar";
 import Footer from "./components/Footer";
@@ -15,18 +15,24 @@ import { pages } from "./data/pages";
 import Motion from "./components/Motion";
 import "./polish.css";
 
-// Scroll to the top on page change, or to the #anchor when the link has one.
+// On a page change, jump straight to the top (or to the #anchor) BEFORE the new
+// page is painted, so it opens like a fresh page instead of scrolling there.
 function ScrollManager() {
   const { pathname, hash } = useLocation();
-  useEffect(() => {
+  const last = useRef(pathname);
+  useLayoutEffect(() => {
+    const samePage = last.current === pathname;
+    last.current = pathname;
+    const behavior = samePage ? "smooth" : "instant";
     if (hash) {
       const el = document.getElementById(hash.slice(1));
       if (el) {
-        el.scrollIntoView();
+        const top = el.getBoundingClientRect().top + window.scrollY - 110;
+        window.scrollTo({ top, behavior });
         return;
       }
     }
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, left: 0, behavior });
   }, [pathname, hash]);
   return null;
 }
