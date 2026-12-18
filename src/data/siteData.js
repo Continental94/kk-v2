@@ -257,6 +257,44 @@ export const contactInterests = [
 // ─────────────────────────────────────────────────────────────
 export const posts = [];
 
+// ─────────────────────────────────────────────────────────────
+// PAGE TITLES AND DESCRIPTIONS  (the browser tab, and the text search
+// engines may show under the link)
+//   For the hand-written pages. Pages in pages.js carry their own, and a
+//   Journal post uses its title and excerpt.
+// ─────────────────────────────────────────────────────────────
+export const pageMeta = {
+  home: {
+    title: "Kreative Korner — Building the Future Through Creativity & Technology",
+    description:
+      "Kreative Korner is an African creative and technology ecosystem. Create. Build. Learn. Solve.",
+  },
+  about: {
+    title: "About Us — Kreative Korner",
+    description:
+      "Kreative Korner is a creative and technology ecosystem operating at the intersection of creativity, technology, education, and innovation.",
+  },
+  services: {
+    title: "Services — Kreative Korner",
+    description:
+      "Creative services, technology development, talent building and innovation — four pillars working together as one ecosystem.",
+  },
+  blog: {
+    title: "Journal — Kreative Korner",
+    description:
+      "Short, practical writing from the Kreative Korner team — on creativity, technology, learning and building solutions.",
+  },
+  contact: {
+    title: "Contact — Kreative Korner",
+    description:
+      "Let’s create, build, learn and solve together. Send Kreative Korner a message, or reach us by email, phone or social media.",
+  },
+  notFound: {
+    title: "Page not found — Kreative Korner",
+    description: "This page doesn’t exist. Let’s get you back somewhere that does.",
+  },
+};
+
 // The four pillars. `color` drives the accent on cards and dots.
 export const ecoPillars = [
   {

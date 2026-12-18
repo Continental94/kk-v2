@@ -1,7 +1,9 @@
 import logoMark from "../assets/mark-white.png";
-import { posts } from "../data/siteData";
+import { pageMeta, posts } from "../data/siteData";
+import usePageMeta from "../hooks/usePageMeta";
 import BlogCard from "../components/BlogCard";
 export default function BlogPage() {
+  usePageMeta(pageMeta.blog.title, pageMeta.blog.description);
   return (
     <>
       <section className="page-hdr bg-chrome">

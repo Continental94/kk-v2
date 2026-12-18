@@ -1,6 +1,7 @@
 import logoMark from "../assets/mark-white.png";
 import { Link, useParams } from "react-router-dom";
-import { posts } from "../data/siteData";
+import { pageMeta, posts } from "../data/siteData";
+import usePageMeta from "../hooks/usePageMeta";
 import NotFoundPage from "./NotFoundPage";
 import BlogCard from "../components/BlogCard";
 const longDate = new Intl.DateTimeFormat("en-US", {
@@ -11,6 +12,12 @@ const longDate = new Intl.DateTimeFormat("en-US", {
 export default function BlogPostPage() {
   let { slug } = useParams(),
     post = posts.find((post) => post.slug === slug);
+  // Called before the early return: this effect runs after the 404 page's own,
+  // so for an unknown slug it must set the 404 text too, not leave it blank.
+  usePageMeta(
+    post ? `${post.title} — Kreative Korner` : pageMeta.notFound.title,
+    post ? post.excerpt : pageMeta.notFound.description,
+  );
   if (!post) return <NotFoundPage />;
   let relatedPosts = posts.filter((post) => post.slug !== slug).slice(0, 2);
   return (

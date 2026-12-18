@@ -5,10 +5,12 @@ import {
   faqs,
   mission,
   outcomes,
+  pageMeta,
   team,
   values,
   vision,
 } from "../data/siteData";
+import usePageMeta from "../hooks/usePageMeta";
 import { Link } from "react-router-dom";
 import "../org.css";
 import Sections from "../components/Sections";
@@ -52,6 +54,7 @@ export function FaqItem({ q, a }) {
   );
 }
 export default function AboutPage() {
+  usePageMeta(pageMeta.about.title, pageMeta.about.description);
   return (
     <>
       <section className="page-hdr bg-chrome">

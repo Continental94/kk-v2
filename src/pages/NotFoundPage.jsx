@@ -1,5 +1,8 @@
 import { Link } from "react-router-dom";
+import { pageMeta } from "../data/siteData";
+import usePageMeta from "../hooks/usePageMeta";
 export default function NotFoundPage() {
+  usePageMeta(pageMeta.notFound.title, pageMeta.notFound.description);
   return (
     <section
       className="bg-chrome"

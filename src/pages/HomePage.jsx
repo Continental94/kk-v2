@@ -7,11 +7,13 @@ import {
   ecoPillars,
   learnFeatures,
   outcomes,
+  pageMeta,
   posts,
   services,
   simpleTerms,
   values,
 } from "../data/siteData";
+import usePageMeta from "../hooks/usePageMeta";
 import Marquee from "../components/Marquee";
 import ServiceCard from "../components/ServiceCard";
 import Scallop from "../components/Scallop";
@@ -54,6 +56,7 @@ const whyChooseUs = [
 ];
 
 export default function HomePage() {
+  usePageMeta(pageMeta.home.title, pageMeta.home.description);
   return (
     <>
       <section className="hero bg-chrome">

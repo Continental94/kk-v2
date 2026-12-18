@@ -1,6 +1,7 @@
 import logoMark from "../assets/mark-white.png";
 import { useState } from "react";
-import { contactInterests, faqs, site } from "../data/siteData";
+import { contactInterests, faqs, pageMeta, site } from "../data/siteData";
+import usePageMeta from "../hooks/usePageMeta";
 import { FaqItem } from "./AboutPage";
 const iconPaths = {
   Instagram:
@@ -156,6 +157,7 @@ function ContactForm() {
   );
 }
 export default function ContactPage() {
+  usePageMeta(pageMeta.contact.title, pageMeta.contact.description);
   return (
     <>
       <section className="page-hdr bg-chrome">

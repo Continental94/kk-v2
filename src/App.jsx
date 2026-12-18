@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import AnnouncementBar from "./components/AnnouncementBar";
 import Footer from "./components/Footer";
@@ -13,6 +13,7 @@ import NotFoundPage from "./pages/NotFoundPage";
 import ServicesPage from "./pages/ServicesPage";
 import { pages } from "./data/pages";
 import Motion from "./components/Motion";
+import usePageMeta from "./hooks/usePageMeta";
 import "./polish.css";
 
 // On a page change, jump straight to the top (or to the #anchor) BEFORE the new
@@ -39,10 +40,7 @@ function ScrollManager() {
 
 // New pages are described in src/data/pages.js
 function Page({ page }) {
-  useEffect(() => {
-    document.title = page.title;
-    document.querySelector('meta[name="description"]')?.setAttribute("content", page.description);
-  }, [page]);
+  usePageMeta(page.title, page.description);
   return <Sections sections={page.sections} />;
 }
 

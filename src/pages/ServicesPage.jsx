@@ -1,10 +1,12 @@
 import logoMark from "../assets/mark-white.png";
-import { buildSteps, learnFeatures, services } from "../data/siteData";
+import { buildSteps, learnFeatures, pageMeta, services } from "../data/siteData";
+import usePageMeta from "../hooks/usePageMeta";
 import ServiceCard from "../components/ServiceCard";
 import { Link } from "react-router-dom";
 import Sections from "../components/Sections";
 import { pillarsBlock } from "../data/pages";
 export default function ServicesPage() {
+  usePageMeta(pageMeta.services.title, pageMeta.services.description);
   return (
     <>
       <section className="page-hdr bg-chrome">

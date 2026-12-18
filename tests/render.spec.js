@@ -19,6 +19,10 @@ const routes = [
   "/no-such-page-render-check",
 ];
 
+function description(page) {
+  return page.locator('meta[name="description"]').getAttribute("content").then((c) => c ?? "");
+}
+
 test("route list was built from the source", () => {
   // Guards against a broken pattern passing by checking nothing.
   expect(dataPaths.length).toBeGreaterThanOrEqual(6);
@@ -40,9 +44,37 @@ for (const route of routes) {
     await expect(main).toBeVisible();
     expect((await main.innerText()).trim(), "main has text").not.toBe("");
     expect(await page.locator("h1").count(), "at least one h1").toBeGreaterThanOrEqual(1);
+    expect((await page.title()).trim(), "tab title").not.toBe("");
+    expect((await description(page)).trim(), "meta description").not.toBe("");
 
     if (route === "/academy") {
       expect(new URL(page.url()).pathname).toBe("/learn");
     }
   });
 }
+
+test("each page sets its own tab title and description", async ({ page }) => {
+  // In-app moves, not fresh loads: every load starts from the index.html title,
+  // so only moving between pages shows a title left over from the page before.
+  // /academy is left out because it redirects to /learn and shares its title.
+  const visited = [];
+  let previous = "";
+  await page.goto("/", { waitUntil: "networkidle" });
+  for (const route of routes.filter((r) => r !== "/academy")) {
+    if (route !== "/") {
+      await page.evaluate((path) => {
+        history.pushState({}, "", path);
+        dispatchEvent(new PopStateEvent("popstate"));
+      }, route);
+    }
+    await expect.poll(() => page.title(), { message: `tab title changes on ${route}` }).not.toBe(previous);
+    previous = await page.title();
+    visited.push({ route, title: previous, description: await description(page) });
+  }
+  const shared = (key) =>
+    visited
+      .filter((v, i) => visited.findIndex((w) => w[key] === v[key]) !== i)
+      .map((v) => `${v.route}: ${v[key]}`);
+  expect(shared("title"), "routes sharing a tab title").toEqual([]);
+  expect(shared("description"), "routes sharing a description").toEqual([]);
+});
