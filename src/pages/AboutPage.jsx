@@ -1,5 +1,4 @@
 import logoMark from "../assets/mark-white.png";
-import { useState } from "react";
 import {
   aboutIntro,
   faqs,
@@ -14,6 +13,7 @@ import usePageMeta from "../hooks/usePageMeta";
 import { Link } from "react-router-dom";
 import "../org.css";
 import Sections from "../components/Sections";
+import FaqItem from "../components/FaqItem";
 import { aboutLinksBlock, positioningBlock, whyExistBlock } from "../data/pages";
 function TeamCard({ name, role, dept, photo, size }) {
   return (
@@ -25,30 +25,6 @@ function TeamCard({ name, role, dept, photo, size }) {
         <div className="mgmt-card__name">{name}</div>
         <div className="mgmt-card__role">{role}</div>
         {dept && <div className="org__dept">{dept}</div>}
-      </div>
-    </div>
-  );
-}
-const channels = [
-  ["Reporting line", "Team members communicate work updates, requests and concerns first to the person directly responsible for supervising their work."],
-  ["Departmental escalation", "Departmental leads review issues within their functions and escalate matters requiring wider authority, resources or strategic decisions to the CEO."],
-  ["Cross-functional communication", "Executives and teams may communicate directly when a task requires collaboration, while keeping their respective leads informed."],
-  ["Official updates", "Important decisions, task assignments, progress reports and approvals should be documented through the organisation's approved communication channels."],
-];
-export function FaqItem({ q, a }) {
-  let [open, setOpen] = useState(false);
-  return (
-    <div className={`faq-item ${open ? "open" : ""}`}>
-      <button
-        className="faq-btn"
-        onClick={() => setOpen((current) => !current)}
-        aria-expanded={open}
-      >
-        {q}
-        <span className="faq-icon">+</span>
-      </button>
-      <div className="faq-body">
-        <p>{a}</p>
       </div>
     </div>
   );

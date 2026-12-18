@@ -10,7 +10,7 @@ export default function AnnouncementBar() {
       return true;
     }
   });
-  if (!visible) return null;
+  if (!announcement.active || !visible) return null;
   function dismiss() {
     try {
       localStorage.setItem(DISMISS_KEY, "1");

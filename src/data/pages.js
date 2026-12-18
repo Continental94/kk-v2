@@ -1,7 +1,8 @@
-// Every page of the site, described as a list of sections.
-// To change wording, edit it here. To add a page, add an entry and (optionally)
-// a link in navItems / the footer in siteData.js. Both the React app and the
-// static HTML build read this same file.
+// The data pages of the site (/create, /build, /learn, /connect, /who-we-serve,
+// /values), each described as a list of sections. To add a page, add an entry and
+// (optionally) a link in navItems / the footer in siteData.js. The services, build
+// steps, learning features and values lists are written in siteData.js; edit
+// them there.
 //
 // Section types: header, split, statement, cards, tiles, process, values, cta.  Wrap a word in *asterisks* in a title to italicise it.
 

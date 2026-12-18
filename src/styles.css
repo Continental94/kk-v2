@@ -891,52 +891,7 @@ hr.rule--chrome {
   color: var(--text-muted);
   line-height: 1.6;
 }
-.fact-card {
-  border-radius: var(--r-lg);
-  text-align: center;
-  box-shadow: var(--shadow-sm);
-  transition:
-    box-shadow 0.25s var(--ease),
-    transform 0.25s var(--ease);
-  background: #fff;
-  border-top: 4px solid #0000;
-  padding: clamp(1.75rem, 4vw, 2.5rem) clamp(1.5rem, 3vw, 2rem);
-}
-.fact-card:hover {
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-}
-.fact-card--creative {
-  border-top-color: var(--brand-copper);
-}
-.fact-card--tech {
-  border-top-color: var(--brand-teal);
-}
-.fact-card--education {
-  border-top-color: var(--brand-gold);
-}
-.fact-card__value {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: var(--step-5);
-  margin-bottom: 0.5rem;
-  line-height: 1;
-  display: block;
-}
-.fact-card--creative .fact-card__value {
-  color: #7a4a28;
-}
-.fact-card--tech .fact-card__value {
-  color: var(--brand-teal);
-}
-.fact-card--education .fact-card__value {
-  color: #7a5810;
-}
-.fact-card__label {
-  font-size: var(--step--1);
-  color: #666;
-  font-weight: 600;
-}
+
 .spec-card {
   background: var(--bg);
   border: 1px solid var(--border);
@@ -980,140 +935,7 @@ hr.rule--chrome {
   color: var(--text-muted);
   line-height: 1.6;
 }
-.team-card {
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--r-lg);
-  padding: 1.75rem;
-  transition:
-    border-color 0.2s,
-    box-shadow 0.2s;
-}
-.team-card:hover {
-  border-color: var(--brand-teal);
-  box-shadow: var(--shadow-sm);
-}
-.team-card__avatar {
-  object-fit: cover;
-  background: linear-gradient(135deg, var(--brand-copper), var(--brand-teal));
-  width: 60px;
-  height: 60px;
-  font-family: var(--font-mono);
-  font-size: var(--step-0);
-  color: var(--on-chrome);
-  border-radius: 50%;
-  flex-shrink: 0;
-  justify-content: center;
-  align-items: center;
-  margin-bottom: 1rem;
-  font-weight: 700;
-  display: flex;
-}
-.team-card__role {
-  font-weight: 700;
-  font-size: var(--step-0);
-  color: var(--text);
-  margin-bottom: 0.2rem;
-}
-.team-card__name {
-  font-family: var(--font-mono);
-  font-size: var(--step--1);
-  color: var(--text-muted);
-  margin-bottom: 0.75rem;
-  display: block;
-}
-.team-card__purpose {
-  font-size: var(--step--1);
-  color: var(--text-muted);
-  line-height: 1.55;
-}
-.testi-card {
-  border-radius: var(--r-lg);
-  transform: rotate(var(--rotate, 0deg));
-  transition:
-    transform 0.3s var(--ease),
-    box-shadow 0.3s var(--ease);
-  box-shadow: var(--shadow-sm);
-  padding: clamp(1.75rem, 3vw, 2.25rem);
-}
-.testi-card:hover {
-  box-shadow: var(--shadow-md);
-  transform: rotate(0) translateY(-4px);
-}
-.testi-card--creative {
-  background: #fde8d8;
-}
-.testi-card--tech {
-  background: #d6e8e4;
-}
-.testi-card--education {
-  background: #faefd0;
-}
-.testi-card__quote {
-  font-size: 2.8rem;
-  line-height: 1;
-  font-family: var(--font-display);
-  margin-bottom: -0.25rem;
-}
-.testi-card--creative .testi-card__quote {
-  color: var(--brand-copper);
-}
-.testi-card--tech .testi-card__quote {
-  color: var(--brand-teal);
-}
-.testi-card--education .testi-card__quote {
-  color: var(--brand-gold);
-}
-.testi-card__text {
-  font-size: var(--step-0);
-  color: #1a2e26;
-  line-height: 1.6;
-  font-family: var(--font-display);
-  margin-bottom: 1rem;
-}
-.testi-card__stars {
-  font-size: var(--step--1);
-  letter-spacing: 0.1em;
-  margin-bottom: 1.1rem;
-}
-.testi-card--creative .testi-card__stars {
-  color: #7a4a28;
-}
-.testi-card--tech .testi-card__stars {
-  color: var(--brand-teal);
-}
-.testi-card--education .testi-card__stars {
-  color: #7a5810;
-}
-.testi-card__footer {
-  align-items: center;
-  gap: 0.75rem;
-  display: flex;
-}
-.testi-card__avatar {
-  background: var(--chrome);
-  width: 40px;
-  height: 40px;
-  font-family: var(--font-mono);
-  color: var(--on-chrome);
-  border-radius: 50%;
-  flex-shrink: 0;
-  justify-content: center;
-  align-items: center;
-  font-size: 0.72rem;
-  font-weight: 700;
-  display: flex;
-}
-.testi-card__name {
-  font-weight: 700;
-  font-size: var(--step--1);
-  color: #1a2e26;
-  display: block;
-}
-.testi-card__role {
-  color: #4a6860;
-  font-size: 0.75rem;
-}
+
 .blog-card {
   background: var(--bg);
   border: 1px solid var(--border);
@@ -1236,28 +1058,7 @@ hr.rule--chrome {
 .blog-card__read-more--academy {
   color: #7a5810;
 }
-.step-card {
-  border-top: 2px solid var(--brand-gold);
-  padding-top: 1.5rem;
-}
-.step-card__num {
-  font-family: var(--font-mono);
-  font-size: var(--step-3);
-  color: var(--brand-gold);
-  margin-bottom: 0.75rem;
-  display: block;
-}
-.step-card__title {
-  font-family: var(--font-display);
-  font-size: var(--step-1);
-  color: var(--on-chrome);
-  margin-bottom: 0.5rem;
-  font-weight: 700;
-}
-.step-card__desc {
-  font-size: var(--step--1);
-  color: var(--on-chrome-mute);
-}
+
 .track-chip {
   background: var(--bg);
   border: 1px solid var(--border);

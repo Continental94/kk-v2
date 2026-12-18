@@ -1,7 +1,6 @@
 export const site = {
   name: "Kreative Korner",
   tagline: "Building the future through creativity & technology.",
-  motto: "Create. Build. Learn. Solve.",
   location: "Lagos, Nigeria",
   email: "kreativekornerafrica@gmail.com",
   phone: "+2347041417481",
