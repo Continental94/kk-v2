@@ -216,15 +216,9 @@ export const team = [
 //   logo : path to a logo inside /public, e.g. "/partners/acme.png"
 //   url  : optional website link
 // Put logo files in  public/partners/  and list them here.
+// The section stays hidden while this list is empty.
 // ─────────────────────────────────────────────────────────────
-export const partners = [
-  { name: "Partner name", logo: null, url: "" },
-  { name: "Partner name", logo: null, url: "" },
-  { name: "Partner name", logo: null, url: "" },
-  { name: "Partner name", logo: null, url: "" },
-  { name: "Partner name", logo: null, url: "" },
-  { name: "Partner name", logo: null, url: "" },
-];
+export const partners = [];
 
 export const faqs = [
   {

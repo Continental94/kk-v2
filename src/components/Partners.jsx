@@ -3,6 +3,7 @@ import { partners } from "../data/siteData";
 
 // Partner logos. Edit the list in src/data/siteData.js (`partners`).
 export default function Partners() {
+  if (partners.length === 0) return null;
   return (
     <section className="section bg-subtle" id="partners">
       <div className="wrap">
