@@ -5,7 +5,7 @@
 //
 // Section types: header, split, statement, cards, tiles, process, values, cta.  Wrap a word in *asterisks* in a title to italicise it.
 
-import { ecoPillars } from "./siteData";
+import { buildSteps, ecoPillars, learnFeatures, services, values } from "./siteData";
 
 const pillarCards = ecoPillars.map((p) => ({
   num: p.num,
@@ -16,6 +16,28 @@ const pillarCards = ecoPillars.map((p) => ({
   color: p.color,
   linkLabel: `Explore ${p.label} →`,
 }));
+
+// The lists below are written once, in siteData.js, and only reshaped here.
+const pad = (i) => String(i + 1).padStart(2, "0");
+const pillarColor = {
+  creative: "var(--brand-copper)",
+  tech: "var(--brand-teal-light)",
+  education: "var(--brand-gold)",
+};
+const serviceCards = services.map((s, i) => ({
+  num: pad(i),
+  title: s.title,
+  desc: s.description,
+  color: "var(--brand-copper)",
+}));
+const buildProcess = buildSteps.map((s) => ({ title: s.title, desc: s.description }));
+const learnCards = learnFeatures.map((f, i) => ({
+  num: pad(i),
+  title: f.title,
+  desc: f.description,
+  color: "var(--brand-gold)",
+}));
+const valueItems = values.map((v) => ({ title: v.title, desc: v.description, color: pillarColor[v.pillar] }));
 
 export const pages = [
   /* ───────────────────────── CREATE ───────────────────────── */
@@ -37,50 +59,7 @@ export const pages = [
         cols: 3,
         label: "What we offer",
         title: "From first idea to finished work.",
-        items: [
-          {
-            num: "01",
-            title: "Brand identity & strategy",
-            desc: "Names, marks, voice and systems that hold up at any size.",
-            color: "var(--brand-copper)",
-          },
-          {
-            num: "02",
-            title: "UI/UX & product design",
-            desc: "Interfaces people understand in the first five seconds.",
-            color: "var(--brand-copper)",
-          },
-          {
-            num: "03",
-            title: "Web & app development",
-            desc: "Websites and apps, from a single landing page to a full product.",
-            color: "var(--brand-copper)",
-          },
-          {
-            num: "04",
-            title: "Photography & videography",
-            desc: "Weddings, events, personal shoots and brand campaigns.",
-            color: "var(--brand-copper)",
-          },
-          {
-            num: "05",
-            title: "Motion design & animation",
-            desc: "Animation that explains things, used where it helps.",
-            color: "var(--brand-copper)",
-          },
-          {
-            num: "06",
-            title: "Creative direction",
-            desc: "A single creative vision, carried across every asset.",
-            color: "var(--brand-copper)",
-          },
-          {
-            num: "07",
-            title: "Content production",
-            desc: "Stories, visuals and campaign material that say one thing clearly.",
-            color: "var(--brand-copper)",
-          },
-        ],
+        items: serviceCards,
       },
       {
         type: "cards",
@@ -136,36 +115,7 @@ export const pages = [
         bg: "white",
         label: "How we build",
         title: "From a problem to a working product.",
-        items: [
-          {
-            title: "Problem research",
-            desc: "Understanding the problem before building anything.",
-          },
-          {
-            title: "Opportunity discovery",
-            desc: "Working out where design and technology can help.",
-          },
-          {
-            title: "Product ideation",
-            desc: "Turning insight into concepts worth testing.",
-          },
-          {
-            title: "Validation",
-            desc: "Checking that people need what the idea offers.",
-          },
-          {
-            title: "Prototyping",
-            desc: "Making ideas tangible so they can be tested early.",
-          },
-          {
-            title: "Digital product development",
-            desc: "Building products that are easy to use and can grow.",
-          },
-          {
-            title: "Testing and iteration",
-            desc: "Improving it with feedback from users until it works.",
-          },
-        ],
+        items: buildProcess,
         closing: "We build to solve.",
       },
       {
@@ -207,44 +157,7 @@ export const pages = [
         cols: 3,
         label: "How we develop talent",
         title: "Skills you can point to.",
-        items: [
-          {
-            num: "01",
-            title: "Structured training",
-            desc: "A clear path from the basics to doing the work on your own.",
-            color: "var(--brand-gold)",
-          },
-          {
-            num: "02",
-            title: "Hands-on projects",
-            desc: "You learn by building complete projects.",
-            color: "var(--brand-gold)",
-          },
-          {
-            num: "03",
-            title: "Mentorship",
-            desc: "Guidance from professionals actively working in the field.",
-            color: "var(--brand-gold)",
-          },
-          {
-            num: "04",
-            title: "Portfolio development",
-            desc: "Work you can show to clients and employers.",
-            color: "var(--brand-gold)",
-          },
-          {
-            num: "05",
-            title: "Career development",
-            desc: "Advice and support as you look for your next role.",
-            color: "var(--brand-gold)",
-          },
-          {
-            num: "06",
-            title: "Community learning",
-            desc: "Learn alongside others, and share what you know.",
-            color: "var(--brand-gold)",
-          },
-        ],
+        items: learnCards,
       },
       {
         type: "split",
@@ -426,48 +339,7 @@ export const pages = [
         bg: "white",
         label: "Our values",
         title: "How we work.",
-        items: [
-          {
-            title: "Creativity with purpose",
-            desc: "Everything we make has a job: to communicate something or to solve a problem.",
-            color: "var(--brand-copper)",
-          },
-          {
-            title: "Technology with intention",
-            desc: "We use technology where it helps people, and build it to grow with them.",
-            color: "var(--brand-teal-light)",
-          },
-          {
-            title: "Innovation through problem-solving",
-            desc: "We study a problem properly before we build anything for it.",
-            color: "var(--brand-gold)",
-          },
-          {
-            title: "Learning & growth",
-            desc: "We keep developing our people, our skills and our ideas.",
-            color: "var(--brand-copper)",
-          },
-          {
-            title: "Partnership",
-            desc: "Good results come from trust and shared goals, so we work closely with the people we build for.",
-            color: "var(--brand-teal-light)",
-          },
-          {
-            title: "Quality",
-            desc: "We hold the same standard from the first plan to the final delivery.",
-            color: "var(--brand-gold)",
-          },
-          {
-            title: "Adaptability",
-            desc: "We stay curious and change our approach when the facts change.",
-            color: "var(--brand-copper)",
-          },
-          {
-            title: "Impact",
-            desc: "We judge our work by what it changes for the people who use it.",
-            color: "var(--brand-teal-light)",
-          },
-        ],
+        items: valueItems,
       },
       {
         type: "statement",

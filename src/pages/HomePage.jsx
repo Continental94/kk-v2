@@ -81,19 +81,19 @@ export default function HomePage() {
               <div className="hero__stats">
                 <div className="hero__stat">
                   <strong>
-                    <CountUp target={4} />
+                    <CountUp target={ecoPillars.length} />
                   </strong>
                   <span>Pillars, one ecosystem</span>
                 </div>
                 <div className="hero__stat">
                   <strong>
-                    <CountUp target={7} />
+                    <CountUp target={services.length} />
                   </strong>
                   <span>Creative &amp; tech services</span>
                 </div>
                 <div className="hero__stat">
                   <strong>
-                    <CountUp target={6} />
+                    <CountUp target={learnFeatures.length} />
                   </strong>
                   <span>Ways we develop talent</span>
                 </div>
