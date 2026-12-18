@@ -32,7 +32,7 @@ export default function NotFoundPage() {
             marginBottom: "1rem",
           }}
         >
-          This page doesn’t exist.
+          This page doesn't exist.
         </h1>
         <p
           style={{
@@ -40,10 +40,10 @@ export default function NotFoundPage() {
             marginBottom: "2rem",
           }}
         >
-          Let’s get you back somewhere that does.
+          Let's get you back somewhere that does.
         </p>
         <Link to="/" className="btn btn-primary btn-lg">
-          Back Home →
+          Back home →
         </Link>
       </div>
     </section>

@@ -9,14 +9,13 @@ export default function Partners() {
       <div className="wrap">
         <div className="section-head center">
           <p className="label label--copper" style={{ marginBottom: "0.75rem" }}>
-            Our Partners
+            Our partners
           </p>
           <h2 className="display display--md section-head__title" style={{ margin: "0 auto" }}>
             Building the ecosystem together.
           </h2>
           <p className="section-head__lede" style={{ margin: "1rem auto 0" }}>
-            Organizations and communities that share our belief that the future should be
-            created, not just consumed.
+            Organisations and communities building with us.
           </p>
         </div>
         <ul className="partner-grid">
@@ -42,7 +41,7 @@ export default function Partners() {
         </ul>
         <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
           <Link to="/contact" className="btn btn-outline-dark">
-            Become a Partner →
+            Become a partner →
           </Link>
         </div>
       </div>

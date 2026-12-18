@@ -159,7 +159,7 @@ export default function AboutPage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                Our Mission
+                Our mission
               </p>
               <p
                 className="display display--sm"
@@ -184,7 +184,7 @@ export default function AboutPage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                Our Vision
+                Our vision
               </p>
               <p
                 className="display display--sm"
@@ -202,7 +202,7 @@ export default function AboutPage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                Our Goal
+                Our goal
               </p>
               <ul
                 style={{
@@ -254,7 +254,7 @@ export default function AboutPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Our Values
+              Our values
             </p>
             <h2 className="display display--md">The principles behind how we work.</h2>
           </div>
@@ -288,12 +288,11 @@ export default function AboutPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Management Team
+              Management team
             </p>
             <h2 className="display display--md">Kreative Korner Leadership.</h2>
             <p className="section-head__lede">
-              The leaders guiding our vision, our creative work, our talent programmes and
-              our community.
+              The people who lead Kreative Korner's strategy, creative work, training and community.
             </p>
           </div>
           <div className="org">
@@ -333,7 +332,7 @@ export default function AboutPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Common Questions
+              Common questions
             </p>
             <h2 className="display display--md">Frequently asked questions.</h2>
           </div>
@@ -350,7 +349,7 @@ export default function AboutPage() {
           <div className="cta-banner">
             <h2 className="cta-banner__title">Ready to build with us?</h2>
             <Link to="/contact" className="btn btn-primary btn-lg">
-              Start a Project →
+              Start a project →
             </Link>
           </div>
         </div>

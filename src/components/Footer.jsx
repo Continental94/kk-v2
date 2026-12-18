@@ -48,8 +48,8 @@ export default function Footer() {
               {[
                 ["/", "Home"],
                 ["/about", "About"],
-                ["/values", "Values & Beliefs"],
-                ["/who-we-serve", "Who We Serve"],
+                ["/values", "Values & beliefs"],
+                ["/who-we-serve", "Who we serve"],
                 ["/services", "Services"],
                 ["/blog", "Journal"],
                 ["/contact", "Contact"],

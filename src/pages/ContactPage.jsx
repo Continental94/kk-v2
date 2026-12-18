@@ -46,7 +46,7 @@ function ContactForm() {
       !Object.keys(nextErrors).length)
     ) {
       let subject = encodeURIComponent(`${form.interest} enquiry from ${form.name}`),
-        body = encodeURIComponent(`${form.message}\n\n— ${form.name} (${form.email})`);
+        body = encodeURIComponent(`${form.message}\n\nFrom ${form.name} (${form.email})`);
       ((window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`),
         setSubmitted(true));
     }
@@ -129,7 +129,7 @@ function ContactForm() {
           name="message"
           value={form.message}
           onChange={handleChange}
-          placeholder="Tell us about what you’d like to create, build, learn or solve…"
+          placeholder="Tell us what you'd like to create, build, learn or solve."
         />
         {errors.message && (
           <span
@@ -151,7 +151,7 @@ function ContactForm() {
           padding: "1rem",
         }}
       >
-        Send Message →
+        Send message →
       </button>
     </form>
   );
@@ -170,7 +170,7 @@ export default function ContactPage() {
               marginBottom: "0.75rem",
             }}
           >
-            Get in Touch
+            Get in touch
           </p>
           <h1
             className="display display--lg"
@@ -179,7 +179,7 @@ export default function ContactPage() {
               maxWidth: "22ch",
             }}
           >
-            Let’s create, build, learn and solve together.
+            Let's create, build, learn and solve together.
           </h1>
         </div>
       </section>
@@ -254,7 +254,7 @@ export default function ContactPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Common Questions
+              Common questions
             </p>
             <h2 className="display display--md">Frequently asked questions.</h2>
           </div>

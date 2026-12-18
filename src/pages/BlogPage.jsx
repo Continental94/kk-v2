@@ -35,8 +35,7 @@ export default function BlogPage() {
               lineHeight: 1.65,
             }}
           >
-            Short, practical writing from the Kreative Korner team — on creativity,
-            technology, learning and building solutions.
+            Short pieces from the Kreative Korner team on creative work, technology, learning and building things.
           </p>
         </div>
       </section>

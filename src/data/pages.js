@@ -21,15 +21,15 @@ export const pages = [
   /* ───────────────────────── CREATE ───────────────────────── */
   {
     path: "/create",
-    title: "Create: Creative & Technology Services — Kreative Korner",
+    title: "Create: creative & technology services | Kreative Korner",
     description:
       "Brand identity, UI/UX, web and app development, photography, videography, motion design, creative direction and content production.",
     sections: [
       {
         type: "header",
         label: "Create",
-        title: "Creative & Technology Services",
-        lede: "We help businesses, organizations, startups, and individuals bring ideas to life.",
+        title: "Creative & technology services",
+        lede: "We help businesses, organisations, startups and individuals turn ideas into brands, products and campaigns.",
       },
       {
         type: "cards",
@@ -40,44 +40,44 @@ export const pages = [
         items: [
           {
             num: "01",
-            title: "Brand Identity & Strategy",
+            title: "Brand identity & strategy",
             desc: "Names, marks, voice and systems that hold up at any size.",
             color: "var(--brand-copper)",
           },
           {
             num: "02",
-            title: "UI/UX & Product Design",
+            title: "UI/UX & product design",
             desc: "Interfaces people understand in the first five seconds.",
             color: "var(--brand-copper)",
           },
           {
             num: "03",
-            title: "Web & App Development",
-            desc: "Fast, scalable builds — from landing page to full product.",
+            title: "Web & app development",
+            desc: "Websites and apps, from a single landing page to a full product.",
             color: "var(--brand-copper)",
           },
           {
             num: "04",
-            title: "Photography & Videography",
+            title: "Photography & videography",
             desc: "Weddings, events, personal shoots and brand campaigns.",
             color: "var(--brand-copper)",
           },
           {
             num: "05",
-            title: "Motion Design & Animation",
-            desc: "Movement that adds clarity, not just polish.",
+            title: "Motion design & animation",
+            desc: "Animation that explains things, used where it helps.",
             color: "var(--brand-copper)",
           },
           {
             num: "06",
-            title: "Creative Direction",
+            title: "Creative direction",
             desc: "A single creative vision, carried across every asset.",
             color: "var(--brand-copper)",
           },
           {
             num: "07",
-            title: "Content Production",
-            desc: "Stories, visuals and campaign assets produced to communicate clearly.",
+            title: "Content production",
+            desc: "Stories, visuals and campaign material that say one thing clearly.",
             color: "var(--brand-copper)",
           },
         ],
@@ -92,7 +92,7 @@ export const pages = [
           {
             eyebrow: "Build",
             title: "Have a problem to solve?",
-            desc: "See how we turn real problems into practical digital products.",
+            desc: "See how we turn problems into working digital products.",
             to: "/build",
             linkLabel: "Explore Build →",
             color: "var(--brand-teal-light)",
@@ -100,7 +100,7 @@ export const pages = [
           {
             eyebrow: "Learn",
             title: "Want to build these skills?",
-            desc: "Structured training, practical projects and mentorship.",
+            desc: "Structured training, hands-on projects and mentorship.",
             to: "/learn",
             linkLabel: "Explore Learn →",
             color: "var(--brand-gold)",
@@ -108,7 +108,7 @@ export const pages = [
           {
             eyebrow: "Contact",
             title: "Ready to start a project?",
-            desc: "Tell us what you want to bring to life.",
+            desc: "Tell us what you want to make.",
             to: "/contact",
             linkLabel: "Get in touch →",
             color: "var(--brand-copper-dark)",
@@ -121,29 +121,29 @@ export const pages = [
   /* ───────────────────────── BUILD ───────────────────────── */
   {
     path: "/build",
-    title: "Build: Innovation & Solution Development — Kreative Korner",
+    title: "Build: innovation & solution development | Kreative Korner",
     description:
-      "We identify meaningful problems and develop practical technology-driven solutions through research, validation, prototyping and iteration.",
+      "We find problems worth solving and build technology for them, through research, validation, prototypes and testing.",
     sections: [
       {
         type: "header",
         label: "Build",
-        title: "Innovation & Solution Development",
-        lede: "We identify meaningful problems and develop practical technology-driven solutions.",
+        title: "Innovation & solution development",
+        lede: "We look for problems worth solving and build technology to solve them.",
       },
       {
         type: "process",
         bg: "white",
         label: "How we build",
-        title: "From a real problem to a working product.",
+        title: "From a problem to a working product.",
         items: [
           {
             title: "Problem research",
-            desc: "Understanding real problems before building anything.",
+            desc: "Understanding the problem before building anything.",
           },
           {
             title: "Opportunity discovery",
-            desc: "Finding where creativity and technology can create real value.",
+            desc: "Working out where design and technology can help.",
           },
           {
             title: "Product ideation",
@@ -151,7 +151,7 @@ export const pages = [
           },
           {
             title: "Validation",
-            desc: "Checking that the idea solves a need people actually have.",
+            desc: "Checking that people need what the idea offers.",
           },
           {
             title: "Prototyping",
@@ -159,11 +159,11 @@ export const pages = [
           },
           {
             title: "Digital product development",
-            desc: "Building practical, human-centered and scalable products.",
+            desc: "Building products that are easy to use and can grow.",
           },
           {
             title: "Testing and iteration",
-            desc: "Refining with real feedback until it works.",
+            desc: "Improving it with feedback from users until it works.",
           },
         ],
         closing: "We build to solve.",
@@ -175,7 +175,7 @@ export const pages = [
         label: "Problem owners",
         title: "Facing a challenge in your industry or community?",
         paragraphs: [
-          "Organizations, industries, and communities come to us with challenges that can be addressed through creativity, technology, and innovation. We start by understanding the problem, then build with you.",
+          "Bring us a problem from your organisation, industry or community. We start by understanding it, then build the solution with you.",
         ],
         link: { label: "Start the conversation →", to: "/contact" },
       },
@@ -191,15 +191,15 @@ export const pages = [
   /* ───────────────────────── LEARN ───────────────────────── */
   {
     path: "/learn",
-    title: "Learn: Talent Development — Kreative Korner",
+    title: "Learn: talent development | Kreative Korner",
     description:
-      "Structured training, practical projects, mentorship, portfolio and career development for emerging creative and technology professionals.",
+      "Structured training, projects, mentorship, and portfolio and career support for people starting out in creative and technology work.",
     sections: [
       {
         type: "header",
         label: "Learn",
-        title: "Talent Development",
-        lede: "We equip emerging professionals with the knowledge, skills, and experience needed to participate in the creative and technology economy.",
+        title: "Talent development",
+        lede: "Training, projects and mentorship for people starting out in creative and technology work.",
       },
       {
         type: "cards",
@@ -211,13 +211,13 @@ export const pages = [
           {
             num: "01",
             title: "Structured training",
-            desc: "Clear learning roadmaps, from beginner foundations to practical proficiency.",
+            desc: "A clear path from the basics to doing the work on your own.",
             color: "var(--brand-gold)",
           },
           {
             num: "02",
-            title: "Practical projects",
-            desc: "You build real work, not just exercises.",
+            title: "Hands-on projects",
+            desc: "You learn by building complete projects.",
             color: "var(--brand-gold)",
           },
           {
@@ -235,7 +235,7 @@ export const pages = [
           {
             num: "05",
             title: "Career development",
-            desc: "Direction and support for your next opportunity.",
+            desc: "Advice and support as you look for your next role.",
             color: "var(--brand-gold)",
           },
           {
@@ -251,10 +251,10 @@ export const pages = [
         bg: "subtle",
         reverse: true,
         media: "copper",
-        label: "Who it’s for",
-        title: "Aspiring and developing professionals.",
+        label: "Who it's for",
+        title: "People starting out, and people levelling up.",
         paragraphs: [
-          "For people seeking practical skills, mentorship, collaboration, and opportunities to work on real projects in creative and technology fields.",
+          "For anyone who wants hands-on skills, a mentor, people to work with, and projects to put in a portfolio.",
         ],
         link: { label: "Ask about training →", to: "/contact" },
       },
@@ -270,15 +270,15 @@ export const pages = [
   /* ───────────────────────── CONNECT ───────────────────────── */
   {
     path: "/connect",
-    title: "Connect: Community & Collaboration — Kreative Korner",
+    title: "Connect: community & collaboration | Kreative Korner",
     description:
-      "We bring together creatives, developers, innovators, entrepreneurs and other professionals to learn, collaborate and build solutions.",
+      "A community where creatives, developers and entrepreneurs meet, learn from each other and work on projects together.",
     sections: [
       {
         type: "header",
         label: "Connect",
-        title: "Community & Collaboration",
-        lede: "We bring together creatives, developers, innovators, entrepreneurs, and other professionals.",
+        title: "Community & collaboration",
+        lede: "Creatives, developers, entrepreneurs and other professionals, working and learning together.",
       },
       {
         type: "tiles",
@@ -309,16 +309,16 @@ export const pages = [
         items: [
           {
             eyebrow: "Learn",
-            title: "Talent Development",
-            desc: "Structured training, practical projects and mentorship.",
+            title: "Talent development",
+            desc: "Structured training, hands-on projects and mentorship.",
             to: "/learn",
             linkLabel: "Explore Learn →",
             color: "var(--brand-gold)",
           },
           {
             eyebrow: "Build",
-            title: "Innovation & Solution Development",
-            desc: "Turning real problems into practical solutions.",
+            title: "Innovation & solution development",
+            desc: "Turning problems into working solutions.",
             to: "/build",
             linkLabel: "Explore Build →",
             color: "var(--brand-teal-light)",
@@ -328,8 +328,8 @@ export const pages = [
       {
         type: "cta",
         bg: "white",
-        title: "Want to be part of what we’re building?",
-        link: { label: "Get in Touch →", to: "/contact" },
+        title: "Want to be part of what we're building?",
+        link: { label: "Get in touch →", to: "/contact" },
       },
     ],
   },
@@ -337,15 +337,15 @@ export const pages = [
   /* ───────────────────────── WHO WE SERVE ───────────────────────── */
   {
     path: "/who-we-serve",
-    title: "Who We Serve — Kreative Korner",
+    title: "Who we serve | Kreative Korner",
     description:
       "Startups and businesses, individuals and creatives, emerging talent, and communities and problem owners.",
     sections: [
       {
         type: "header",
-        label: "Who We Serve",
-        title: "Four audiences. One ecosystem.",
-        lede: "Kreative Korner serves four primary audiences.",
+        label: "Who we serve",
+        title: "Four groups we work with.",
+        lede: "Find the one that sounds like you.",
       },
       {
         type: "cards",
@@ -356,8 +356,8 @@ export const pages = [
           {
             id: "startups",
             num: "01",
-            title: "Startups & Businesses",
-            desc: "Organizations that need creative, digital, and technological support to build, launch, and grow.",
+            title: "Startups & businesses",
+            desc: "Companies that need design, digital or technical help to launch and grow.",
             color: "var(--brand-copper)",
             links: [
               { label: "Create", to: "/create" },
@@ -367,8 +367,8 @@ export const pages = [
           {
             id: "individuals",
             num: "02",
-            title: "Individuals & Creatives",
-            desc: "People looking to develop their skills, build their personal brands, create meaningful work, or bring ideas to life.",
+            title: "Individuals & creatives",
+            desc: "People who want to build their skills, grow a personal brand or get an idea made.",
             color: "var(--brand-teal-light)",
             links: [
               { label: "Create", to: "/create" },
@@ -378,8 +378,8 @@ export const pages = [
           {
             id: "talent",
             num: "03",
-            title: "Emerging Technology & Creative Talent",
-            desc: "Aspiring and developing professionals seeking practical skills, mentorship, collaboration, and opportunities to work on real projects.",
+            title: "Emerging technology & creative talent",
+            desc: "People starting or growing a creative or tech career who want skills, mentors and projects for their portfolio.",
             color: "var(--brand-gold)",
             links: [
               { label: "Learn", to: "/learn" },
@@ -389,8 +389,8 @@ export const pages = [
           {
             id: "communities",
             num: "04",
-            title: "Communities & Problem Owners",
-            desc: "Organizations, industries, and communities facing challenges that can be addressed through creativity, technology, and innovation.",
+            title: "Communities & problem owners",
+            desc: "Organisations and communities with a problem that design or technology could help solve.",
             color: "var(--brand-copper-dark)",
             links: [
               { label: "Build", to: "/build" },
@@ -403,7 +403,7 @@ export const pages = [
         type: "cta",
         bg: "subtle",
         title: "Not sure which describes you? Just ask.",
-        link: { label: "Get in Touch →", to: "/contact" },
+        link: { label: "Get in touch →", to: "/contact" },
       },
     ],
   },
@@ -411,60 +411,60 @@ export const pages = [
   /* ───────────────────────── VALUES ───────────────────────── */
   {
     path: "/values",
-    title: "Values & Beliefs — Kreative Korner",
+    title: "Values & beliefs | Kreative Korner",
     description:
-      "The values and beliefs behind Kreative Korner: creativity with purpose, technology with intention, and innovation through problem-solving.",
+      "The values behind how Kreative Korner works, and what we believe Africa can build.",
     sections: [
       {
         type: "header",
-        label: "Values & Beliefs",
+        label: "Values & beliefs",
         title: "What we stand for.",
         lede: "The principles behind how we work, and what we believe is possible.",
       },
       {
         type: "values",
         bg: "white",
-        label: "Our Values",
+        label: "Our values",
         title: "How we work.",
         items: [
           {
-            title: "Creativity with Purpose",
-            desc: "We create to communicate, solve problems, and generate value.",
+            title: "Creativity with purpose",
+            desc: "Everything we make has a job: to communicate something or to solve a problem.",
             color: "var(--brand-copper)",
           },
           {
-            title: "Technology with Intention",
-            desc: "We use technology to create useful, human-centered, and scalable solutions.",
+            title: "Technology with intention",
+            desc: "We use technology where it helps people, and build it to grow with them.",
             color: "var(--brand-teal-light)",
           },
           {
-            title: "Innovation through Problem-Solving",
-            desc: "We focus on understanding real problems before building solutions.",
+            title: "Innovation through problem-solving",
+            desc: "We study a problem properly before we build anything for it.",
             color: "var(--brand-gold)",
           },
           {
-            title: "Learning & Growth",
-            desc: "We continuously develop people, skills, ideas, and capabilities.",
+            title: "Learning & growth",
+            desc: "We keep developing our people, our skills and our ideas.",
             color: "var(--brand-copper)",
           },
           {
             title: "Partnership",
-            desc: "We believe meaningful results are built through trust, collaboration, and shared goals.",
+            desc: "Good results come from trust and shared goals, so we work closely with the people we build for.",
             color: "var(--brand-teal-light)",
           },
           {
             title: "Quality",
-            desc: "We pursue excellence from strategy through execution.",
+            desc: "We hold the same standard from the first plan to the final delivery.",
             color: "var(--brand-gold)",
           },
           {
             title: "Adaptability",
-            desc: "We remain curious, flexible, and ready to evolve.",
+            desc: "We stay curious and change our approach when the facts change.",
             color: "var(--brand-copper)",
           },
           {
             title: "Impact",
-            desc: "We measure our work by the value it creates and the problems it helps solve.",
+            desc: "We judge our work by what it changes for the people who use it.",
             color: "var(--brand-teal-light)",
           },
         ],
@@ -472,9 +472,9 @@ export const pages = [
       {
         type: "statement",
         bg: "teal",
-        label: "What We Believe",
-        lines: ["Africa has the talent.", "Africa has the creativity.", "Africa has the ideas."],
-        sub: "What is needed is an ecosystem that can connect those ideas and people with the knowledge, technology, opportunities, and resources required to build.",
+        label: "What we believe",
+        lines: ["Africa has the talent and the ideas.", "What it often lacks is a way to build them."],
+        sub: "Kreative Korner connects people and ideas with the skills, technology, opportunities and resources they need to get built.",
       },
       {
         type: "tiles",
@@ -487,14 +487,14 @@ export const pages = [
           "Skills can become opportunities.",
           "Talent can become teams.",
           "Problems can become solutions.",
-          "Creativity and technology can become tools for meaningful growth.",
+          "Creativity and technology can become tools for growth.",
         ],
       },
       {
         type: "cta",
         bg: "subtle",
-        title: "Create. Build. Learn. Solve. Let’s do it together.",
-        link: { label: "Get in Touch →", to: "/contact" },
+        title: "Create. Build. Learn. Solve. Let's do it together.",
+        link: { label: "Get in touch →", to: "/contact" },
       },
     ],
   },
@@ -516,34 +516,34 @@ export const audienceBlock = {
   type: "cards",
   bg: "white",
   cols: 4,
-  label: "Who We Serve",
+  label: "Who we serve",
   title: "Built for people with ideas and problems worth solving.",
   items: [
     {
       eyebrow: "Audience",
-      title: "Startups & Businesses",
-      desc: "Creative, digital, and technological support to build, launch, and grow.",
+      title: "Startups & businesses",
+      desc: "Design, digital and technical help to launch and grow.",
       to: "/who-we-serve#startups",
       linkLabel: "Learn more →",
     },
     {
       eyebrow: "Audience",
-      title: "Individuals & Creatives",
-      desc: "Develop your skills, build your personal brand, and bring ideas to life.",
+      title: "Individuals & creatives",
+      desc: "Build your skills and your personal brand, or get an idea made.",
       to: "/who-we-serve#individuals",
       linkLabel: "Learn more →",
     },
     {
       eyebrow: "Audience",
-      title: "Emerging Technology & Creative Talent",
-      desc: "Practical skills, mentorship, collaboration, and real projects.",
+      title: "Emerging technology & creative talent",
+      desc: "Skills, mentors and portfolio projects.",
       to: "/who-we-serve#talent",
       linkLabel: "Learn more →",
     },
     {
       eyebrow: "Audience",
-      title: "Communities & Problem Owners",
-      desc: "Challenges that can be addressed through creativity, technology, and innovation.",
+      title: "Communities & problem owners",
+      desc: "Problems that design or technology could help solve.",
       to: "/who-we-serve#communities",
       linkLabel: "Learn more →",
     },
@@ -553,8 +553,8 @@ export const audienceBlock = {
 export const beliefsBlock = {
   type: "statement",
   bg: "teal",
-  lines: ["Africa has the talent.", "Africa has the creativity.", "Africa has the ideas."],
-  sub: "What is needed is an ecosystem that can connect those ideas and people with the knowledge, technology, opportunities, and resources required to build.",
+  lines: ["Africa has the talent and the ideas.", "What it often lacks is a way to build them."],
+  sub: "Kreative Korner connects people and ideas with the skills, technology, opportunities and resources they need to get built.",
   link: { label: "Our values & beliefs →", to: "/values" },
 };
 
@@ -567,7 +567,7 @@ export const aboutLinksBlock = {
   items: [
     {
       eyebrow: "Values",
-      title: "Values & Beliefs",
+      title: "Values & beliefs",
       desc: "The principles behind how we work, and what we believe is possible.",
       to: "/values",
       linkLabel: "Read more →",
@@ -575,7 +575,7 @@ export const aboutLinksBlock = {
     },
     {
       eyebrow: "Audience",
-      title: "Who We Serve",
+      title: "Who we serve",
       desc: "Startups, creatives, emerging talent, and communities with problems to solve.",
       to: "/who-we-serve",
       linkLabel: "Read more →",
@@ -598,12 +598,12 @@ export const whyExistBlock = {
   bg: "subtle",
   reverse: true,
   media: "copper",
-  label: "Why We Exist",
-  title: "To bridge the gap between ideas and execution.",
+  label: "Why we exist",
+  title: "To close the gap between having an idea and getting it built.",
   paragraphs: [
-    "Africa has talented people, creative ideas, and growing technological opportunities. Yet there remains a gap between ideas and execution, talent and opportunity, and problems and locally relevant solutions.",
-    "We create an environment where people can develop skills, businesses can access creative and technological capabilities, and teams can come together to transform problems and ideas into practical solutions.",
-    "We believe the future should not only be consumed. It should be created.",
+    "Africa has talented people, good ideas and a growing tech sector. Too often the ideas stay ideas, the talent doesn't find work, and local problems wait for solutions built somewhere else.",
+    "At Kreative Korner, people learn skills, businesses get creative and technical help, and teams form around problems worth solving.",
+    "The future gets made somewhere. We want more of it made here.",
   ],
 };
 
@@ -611,10 +611,10 @@ export const positioningBlock = {
   type: "split",
   bg: "white",
   media: "mixed",
-  label: "Our Positioning",
-  title: "Not just an agency. An ecosystem.",
+  label: "Our positioning",
+  title: "Four parts, one team.",
   paragraphs: [
-    "Kreative Korner is an African creative and technology ecosystem that combines creative services, technology development, talent building, and innovation to help people and businesses grow while creating practical solutions to real world problems.",
-    "We are not simply a creative agency, technology company, or training platform. We are an ecosystem where people, ideas, creativity, and technology come together to create, build, learn, and solve.",
+    "Kreative Korner is an African creative and technology ecosystem. We offer creative services, develop technology, train new talent and work on new ideas, to help people and businesses grow.",
+    "A creative agency, a technology company or a training platform usually does one of these. We do all four, under one name, so people and ideas can move between them.",
   ],
 };

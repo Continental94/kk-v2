@@ -1,12 +1,12 @@
 const marqueeItems = [
-  "Brand Identity",
-  "UI/UX Design",
-  "Web & App Development",
+  "Brand identity",
+  "UI/UX design",
+  "Web & app development",
   "Photography",
   "Videography",
-  "Motion Design",
-  "Talent Development",
-  "Creative Direction",
+  "Motion design",
+  "Talent development",
+  "Creative direction",
 ];
 export default function Marquee({ dark = true }) {
   let items = [...marqueeItems, ...marqueeItems];

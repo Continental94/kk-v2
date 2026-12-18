@@ -24,34 +24,34 @@ import { audienceBlock, beliefsBlock, pillarsBlock } from "../data/pages";
 
 const whyChooseUs = [
   {
-    icon: "🎨",
+    icon: "✦",
     title: "Create",
     desc: "Brand identity, UI/UX, web and app development, photography, motion and content.",
   },
   {
-    icon: "💡",
+    icon: "◈",
     title: "Build",
-    desc: "Practical, technology-driven solutions to real problems, built to solve.",
+    desc: "Technology built to solve specific, local problems.",
   },
   {
-    icon: "🎓",
+    icon: "◎",
     title: "Learn",
     desc: "Structured training, mentorship and portfolio development for emerging talent.",
   },
   {
-    icon: "🤝",
+    icon: "◇",
     title: "Connect",
     desc: "A community of creatives, developers, innovators and entrepreneurs.",
   },
   {
-    icon: "🌍",
+    icon: "○",
     title: "Built for Africa",
     desc: "African challenges inspire African solutions, and African talent builds them.",
   },
   {
-    icon: "🧭",
-    title: "An Ecosystem, Not Just an Agency",
-    desc: "People, ideas, creativity and technology come together to create, build, learn and solve.",
+    icon: "△",
+    title: "Four parts, one team",
+    desc: "Services, technology, training and community under one name.",
   },
 ];
 
@@ -68,15 +68,14 @@ export default function HomePage() {
                 Building the future through <em>creativity</em> &amp; technology.
               </h1>
               <p className="hero__lede">
-                Kreative Korner is a creative and technology ecosystem operating at the
-                intersection of creativity, technology, education, and innovation.
+                Kreative Korner is a Lagos-based creative and technology ecosystem. We design, build, teach and bring people together.
               </p>
               <div className="hero__ctas">
                 <Link to="/services" className="btn btn-primary btn-lg">
-                  Explore What We Do →
+                  Explore what we do →
                 </Link>
                 <Link to="/contact" className="btn btn-outline-light btn-lg">
-                  Work With Us
+                  Work with us
                 </Link>
               </div>
               <div className="hero__stats">
@@ -135,7 +134,7 @@ export default function HomePage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                About Us
+                About us
               </p>
               <h2
                 className="display display--md"
@@ -143,7 +142,7 @@ export default function HomePage() {
                   marginBottom: "1.25rem",
                 }}
               >
-                Beyond providing services, we are building an ecosystem.
+                We do client work, and we are building something bigger around it.
               </h2>
               <p
                 style={{
@@ -216,7 +215,7 @@ export default function HomePage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Our Goal
+              Our goal
             </p>
             <h2
               className="display display--md section-head__title"
@@ -262,8 +261,7 @@ export default function HomePage() {
                 margin: "1rem auto 0",
               }}
             >
-              Creative services, technology development, talent building and innovation —
-              working together as one ecosystem.
+              Creative services, technology development, talent training and innovation, run by one team.
             </p>
           </div>
           <div className="grid cols-3 gap-6">
@@ -290,7 +288,7 @@ export default function HomePage() {
                   marginBottom: "0.75rem",
                 }}
               >
-                Learn · Talent Development
+                Learn · Talent development
               </p>
               <h2
                 className="display display--md"
@@ -299,7 +297,7 @@ export default function HomePage() {
                   marginBottom: "1.25rem",
                 }}
               >
-                Skills, mentorship and real projects.
+                Skills, mentors and portfolio projects.
               </h2>
               <p
                 style={{
@@ -309,8 +307,7 @@ export default function HomePage() {
                   maxWidth: "42ch",
                 }}
               >
-                We equip emerging professionals with the knowledge, skills, and experience
-                needed to participate in the creative and technology economy.
+                Training, projects and mentorship for people starting out in creative and technology work.
               </p>
               <div
                 style={{
@@ -323,7 +320,7 @@ export default function HomePage() {
                   Explore Learn →
                 </Link>
                 <Link to="/contact" className="btn btn-outline-light btn-lg">
-                  Ask About Training
+                  Ask about training
                 </Link>
               </div>
             </div>
@@ -358,7 +355,7 @@ export default function HomePage() {
                 marginBottom: "0.75rem",
               }}
             >
-              What We Stand For
+              What we stand for
             </p>
             <h2
               className="display display--md section-head__title"
@@ -393,7 +390,7 @@ export default function HomePage() {
                 marginBottom: "0.75rem",
               }}
             >
-              In Simple Terms
+              In simple terms
             </p>
             <h2
               className="display display--md section-head__title"
@@ -456,7 +453,7 @@ export default function HomePage() {
               marginBottom: "0.75rem",
             }}
           >
-            Stay Connected
+            Stay connected
           </p>
           <h2
             className="display display--md"
@@ -473,8 +470,7 @@ export default function HomePage() {
               marginBottom: "2rem",
             }}
           >
-            News, programmes and opportunities from the ecosystem — straight to your
-            inbox.
+            News, programmes and openings from Kreative Korner, sent to your inbox.
           </p>
           <div
             style={{
@@ -508,11 +504,11 @@ export default function HomePage() {
                 Ready?
               </p>
               <h2 className="cta-banner__title">
-                Have an idea or a problem worth solving? Let’s build it.
+                Have an idea or a problem worth solving? Let's build it.
               </h2>
             </div>
             <Link to="/contact" className="btn btn-primary btn-lg">
-              Get in Touch →
+              Get in touch →
             </Link>
           </div>
         </div>

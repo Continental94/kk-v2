@@ -15,7 +15,7 @@ export default function BlogPostPage() {
   // Called before the early return: this effect runs after the 404 page's own,
   // so for an unknown slug it must set the 404 text too, not leave it blank.
   usePageMeta(
-    post ? `${post.title} — Kreative Korner` : pageMeta.notFound.title,
+    post ? `${post.title} | Kreative Korner` : pageMeta.notFound.title,
     post ? post.excerpt : pageMeta.notFound.description,
   );
   if (!post) return <NotFoundPage />;
@@ -90,7 +90,7 @@ export default function BlogPostPage() {
                 marginBottom: "1.5rem",
               }}
             >
-              Keep Reading
+              Keep reading
             </p>
             <div className="grid cols-2 gap-6">
               {relatedPosts.map((related) => (

@@ -19,7 +19,7 @@ export default function ServicesPage() {
               marginBottom: "0.75rem",
             }}
           >
-            What We Do
+            What we do
           </p>
           <h1
             className="display display--lg"
@@ -38,8 +38,7 @@ export default function ServicesPage() {
               lineHeight: 1.65,
             }}
           >
-            Creative services, technology development, talent building and innovation —
-            four pillars working together as one ecosystem.
+            Creative services, technology development, talent training and innovation. Four pillars, one team.
           </p>
         </div>
       </section>
@@ -53,7 +52,7 @@ export default function ServicesPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Create · For Businesses, Organizations, Startups &amp; Individuals
+              Create · For businesses, organisations, startups &amp; individuals
             </p>
             <h2 className="display display--md">Creative &amp; Technology Services</h2>
           </div>
@@ -74,7 +73,7 @@ export default function ServicesPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Learn · For Emerging Professionals
+              Learn · For people starting out
             </p>
             <h2
               className="display display--md"
@@ -82,7 +81,7 @@ export default function ServicesPage() {
                 color: "var(--on-chrome)",
               }}
             >
-              Talent Development
+              Talent development
             </h2>
           </div>
           <div className="grid cols-3 gap-6">
@@ -138,7 +137,7 @@ export default function ServicesPage() {
                 marginBottom: "0.75rem",
               }}
             >
-              Build · How We Build
+              Build · How we build
             </p>
             <h2
               className="display display--md section-head__title"
@@ -146,7 +145,7 @@ export default function ServicesPage() {
                 margin: "0 auto",
               }}
             >
-              From a real problem to a working product.
+              From a problem to a working product.
             </h2>
           </div>
           <div className="grid cols-4 gap-6">
@@ -181,7 +180,7 @@ export default function ServicesPage() {
           <div className="cta-banner">
             <h2 className="cta-banner__title">Not sure which service fits? Just ask.</h2>
             <Link to="/contact" className="btn btn-primary btn-lg">
-              Talk to Us →
+              Talk to us →
             </Link>
           </div>
         </div>

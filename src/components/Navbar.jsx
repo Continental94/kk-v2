@@ -49,7 +49,7 @@ export default function Navbar() {
               {theme === "dark" ? "☀" : "☽"}
             </button>
             <Link to="/contact" className="btn btn-primary btn-sm">
-              Start a Project
+              Start a project
             </Link>
             <button
               className="nav__toggle"
@@ -82,7 +82,7 @@ export default function Navbar() {
             </div>
           ))}
           <Link to="/contact" className="btn btn-primary" style={{ marginTop: "1.25rem" }} onClick={close}>
-            Start a Project →
+            Start a project →
           </Link>
         </nav>
       </div>
