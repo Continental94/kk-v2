@@ -248,88 +248,14 @@ export const contactInterests = [
   "Something else",
 ];
 
-export const posts = [
-  {
-    slug: "why-every-startup-needs-a-brand-before-a-product",
-    title: "Why Every Startup Needs a Brand Before a Product",
-    excerpt:
-      "Building the thing is only half the job. If nobody can describe what you do in one sentence, the product won’t matter.",
-    date: "2026-05-20",
-    readTime: "4 min read",
-    pillar: "creative",
-    category: "Branding",
-    body: [
-      "Most founders we meet want to start with the product. That instinct makes sense — the product is the thing you can point to, demo, and ship. But a product without a brand is just a feature waiting for a story.",
-      "A brand isn’t a logo or a color palette. It’s the answer to three questions: who is this for, what do we believe, and why should anyone care. Get those answers clear before the first line of code, and every design decision afterward gets easier — your UI copy, your onboarding flow, even your pricing page start pulling in the same direction.",
-      "We’ve seen the opposite happen too often: a polished app with no clear point of view, competing for attention against ten other apps that all look the same. Clarity is the actual differentiator, and clarity comes from brand work, not feature work.",
-      "If you’re building something right now, our advice is simple — spend a week on who you are before you spend a month on what you’re building. It’s the cheapest insurance you’ll ever buy.",
-    ],
-  },
-  {
-    slug: "inside-our-learn-programmes-from-beginners-to-builders",
-    title: "From Beginners to Builders: How We Develop Talent",
-    excerpt:
-      "A look at how Kreative Korner develops talent — and why mentorship matters more than the curriculum.",
-    date: "2026-05-08",
-    readTime: "5 min read",
-    pillar: "education",
-    category: "Learn",
-    body: [
-      "People come to Kreative Korner to learn with wildly different starting points — some have never opened a design tool, others are switching careers entirely. By the end, most of them are shipping real, defensible work.",
-      "The curriculum matters, but it’s not the secret. The roadmap gets people through the fundamentals; the mentorship is what gets them through the moments where they’re stuck and ready to quit. Every learning path pairs people with someone actively working in the field, not just someone who once was.",
-      "We design every learning path around one rule: you should be able to point at something real by the end. Not a toy exercise — a portfolio piece you could actually show a client or an employer. That’s the bar.",
-      "If you’ve been thinking about a career switch into tech or creative work, the hardest part is usually just starting. Our Learn pillar is the easiest place we know to do that.",
-    ],
-  },
-  {
-    slug: "ui-vs-ux-the-real-difference",
-    title: "The Real Difference Between UI and UX (And Why It Matters)",
-    excerpt:
-      "They get used interchangeably constantly, and that confusion costs teams real money. Here’s the distinction that actually matters.",
-    date: "2026-04-22",
-    readTime: "3 min read",
-    pillar: "tech",
-    category: "Product",
-    body: [
-      "UI is what something looks like. UX is whether anyone can actually use it. They overlap constantly, but they are not the same discipline, and conflating them is how teams end up with beautiful products nobody can navigate.",
-      "A button can be perfectly styled — right color, right shadow, right hover state — and still be the wrong button in the wrong place, asking the user to do something they weren’t ready to do yet. That’s a UX failure wearing a UI costume.",
-      "Good UX starts before any visual design: mapping what the user is actually trying to accomplish, and removing every unnecessary step between them and that goal. UI then makes that path feel good to walk down.",
-      "When we scope a product project, we insist on doing both in order — structure first, polish second — because polish on top of a confusing structure just makes the confusion prettier.",
-    ],
-  },
-  {
-    slug: "capturing-a-wedding-like-a-brand-story",
-    title: "Behind the Lens: Capturing a Wedding Like a Brand Story",
-    excerpt:
-      "The same storytelling instincts we bring to a brand campaign apply to someone’s biggest day — maybe more so.",
-    date: "2026-04-03",
-    readTime: "3 min read",
-    pillar: "creative",
-    category: "Photography",
-    body: [
-      "When we shoot a brand campaign, we’re always asking: what’s the story this audience needs to feel? We ask the exact same question at a wedding — just with a different audience, and far higher stakes.",
-      "A wedding isn’t a checklist of poses. It’s a narrative with a beginning, a middle, and an ending, and our job is to notice the unscripted moments that actually carry the emotion — the look exchanged before the vows, not just the kiss everyone expects.",
-      "That’s the same instinct that makes a brand film work: restraint. Knowing what not to shoot, what not to over-direct, and trusting that the realest moment will outlast the most polished one.",
-      "Whether it’s a product launch or a wedding day, we treat every shoot as a story first and a deliverable second — because that’s the version people actually keep coming back to.",
-    ],
-  },
-  {
-    slug: "five-things-we-look-for-in-junior-designers",
-    title: "Five Things We Look For When Hiring Junior Designers",
-    excerpt:
-      "Portfolio polish matters less than you think. Here’s what actually gets someone hired on our creative team.",
-    date: "2026-03-15",
-    readTime: "4 min read",
-    pillar: "creative",
-    category: "Hiring",
-    body: [
-      "We review a lot of junior design portfolios, and the ones that stand out rarely have the flashiest visuals. They have something harder to fake: clear thinking, visible on the page.",
-      "First, we look for process — not just the final shot, but the messy middle: sketches, rejected directions, the reasoning behind a choice. Second, constraints — can they design within a real brief, not just a personal passion project with no rules.",
-      "Third, we look for range without losing a point of view — work that adapts to different briefs but still feels like it came from the same person. Fourth, feedback handling — how someone talks about a critique they received tells us more than the work itself.",
-      "And fifth, simply: do they explain their work like a person, not a buzzword generator. If someone can tell us why a decision works in plain language, the design skills are usually trainable. The judgment is the rare part.",
-    ],
-  },
-];
+// ─────────────────────────────────────────────────────────────
+// POSTS  (the Journal at /blog, and the latest three on the Home page)
+//   slug, title, excerpt, date (YYYY-MM-DD), readTime (e.g. "5 min read"),
+//   pillar, category, body (an array of paragraphs)
+// While this list is empty, /blog shows a "coming soon" message and the
+// Home page hides its Journal section.
+// ─────────────────────────────────────────────────────────────
+export const posts = [];
 
 // The four pillars. `color` drives the accent on cards and dots.
 export const ecoPillars = [

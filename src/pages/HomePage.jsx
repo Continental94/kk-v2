@@ -410,33 +410,35 @@ export default function HomePage() {
           </ul>
         </div>
       </section>
-      <section className="section bg-subtle">
-        <div className="wrap">
-          <div className="section-head-row">
-            <div>
-              <p
-                className="label label--copper"
-                style={{
-                  marginBottom: "0.75rem",
-                }}
-              >
-                From the Journal
-              </p>
-              <h2 className="display display--md">
-                Notes on building, branding &amp; learning.
-              </h2>
+      {posts.length > 0 && (
+        <section className="section bg-subtle">
+          <div className="wrap">
+            <div className="section-head-row">
+              <div>
+                <p
+                  className="label label--copper"
+                  style={{
+                    marginBottom: "0.75rem",
+                  }}
+                >
+                  From the Journal
+                </p>
+                <h2 className="display display--md">
+                  Notes on building, branding &amp; learning.
+                </h2>
+              </div>
+              <Link to="/blog" className="btn btn-outline-dark">
+                All posts →
+              </Link>
             </div>
-            <Link to="/blog" className="btn btn-outline-dark">
-              All posts →
-            </Link>
+            <div className="grid cols-3 gap-6">
+              {posts.slice(0, 3).map((post) => (
+                <BlogCard key={post.slug} post={post} />
+              ))}
+            </div>
           </div>
-          <div className="grid cols-3 gap-6">
-            {posts.slice(0, 3).map((post) => (
-              <BlogCard key={post.slug} post={post} />
-            ))}
-          </div>
-        </div>
-      </section>
+        </section>
+      )}
       <section className="section bg-chrome">
         <div
           className="wrap"

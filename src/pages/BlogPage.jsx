@@ -40,19 +40,27 @@ export default function BlogPage() {
       </section>
       <section className="section bg-white">
         <div className="wrap">
-          <p
-            className="label label--teal"
-            style={{
-              marginBottom: "1.5rem",
-            }}
-          >
-            {posts.length} Articles
-          </p>
-          <div className="grid cols-3 gap-6">
-            {posts.map((post) => (
-              <BlogCard key={post.slug} post={post} />
-            ))}
-          </div>
+          {posts.length === 0 ? (
+            <p style={{ maxWidth: "48ch", lineHeight: 1.65 }}>
+              The first articles are on their way. Check back soon.
+            </p>
+          ) : (
+            <>
+              <p
+                className="label label--teal"
+                style={{
+                  marginBottom: "1.5rem",
+                }}
+              >
+                {posts.length} Articles
+              </p>
+              <div className="grid cols-3 gap-6">
+                {posts.map((post) => (
+                  <BlogCard key={post.slug} post={post} />
+                ))}
+              </div>
+            </>
+          )}
         </div>
       </section>
     </>
